@@ -72,7 +72,7 @@
 	About DesignCraft	DesignCraft について
 	Above/Right	上／右
 	Absolute Colorimetric	絶対比色
-	Absolute Numbering (instead of Section Numbering)	通しノンブル (セクションノンブルの代わり)
+	Absolute Numbering (instead of Section Numbering)	通しページ番号 (セクションごとの番号の代わり)
 	Absolute page positions (not section labels), e.g. 1-5, 8 or all	セクションのページ番号ではなく、先頭からの順番で指定 (例: 1-5、8、all)
 	Absorb Ideographic Space at Line End	全角スペースを行末吸収
 	Accept	採用
@@ -83,7 +83,7 @@
 	Across the Line:	横組み上下／縦組み左右:
 	Actions	操作
 	Activate Document	ドキュメントをアクティブ化
-	Active Layer	アクティブなレイヤー
+	Active Layer	アクティブレイヤー
 	Actual Size	実際のサイズ
 	Add a Count (*2, †2)	番号を付ける (*2, †2)
 	Add a hold shortcut to {label}	{label} に長押しショートカットを追加
@@ -180,7 +180,7 @@
 	All Inks	すべてのインキ
 	All layouts in one PDF	すべてのレイアウトを 1 つの PDF に
 	All Lines	すべての行
-	All Lines in Paragraph	段落のすべての行
+	All Lines in Paragraph	段落内のすべての行
 	All records	すべてのレコード
 	All releases are listed at	すべてのリリースはこちらにあります:
 	All Small Caps	すべてスモールキャップス
@@ -194,9 +194,9 @@
 	Alt-click clears overrides	Alt を押しながらクリックするとオーバーライドを消去します
 	Alternate Layout Options…	別レイアウトオプション…
 	Alternates	代替字形
-	Alternating Column Fills	列の交互塗り
+	Alternating Column Fills	列の塗りを交互にする
 	Alternating Fills…	交互の塗り…
-	Alternating Row Fills	行の交互塗り
+	Alternating Row Fills	行の塗りを交互にする
 	Anchor Point(s)	アンカーポイント
 	Anchored Object	アンカー付きオブジェクト
 	Anchored Object Marker	アンカー付きオブジェクトマーカー
@@ -237,13 +237,13 @@
 	Apply None	カラーなしを適用
 	Apply None (/)	カラーなしを適用 (/)
 	Apply Normal	通常の位置を適用
-	Apply Numbering & Section Options	ノンブルとセクション設定を適用
+	Apply Numbering & Section Options	ページ番号とセクション設定を適用
 	Apply Numbers	段落番号を適用
 	Apply Object Style	オブジェクトスタイルを適用
 	Apply Paragraph Style	段落スタイルを適用
 	Apply Parent	親ページを適用
-	Apply Parent to Pages	ページに親ページを適用
-	Apply Parent to Pages…	ページに親ページを適用…
+	Apply Parent to Pages	親ページをページに適用
+	Apply Parent to Pages…	親ページをページに適用…
 	Apply Parent:	適用する親ページ:
 	Apply Style to Selection	選択範囲にスタイルを適用
 	Apply Style:	適用するスタイル:
@@ -325,7 +325,7 @@
 	Bevel and Emboss	ベベルとエンボス
 	Beveled Rectangle	角を面取りした長方形
 	Binary assets removed	削除したバイナリファイル数
-	Bind to frame	フレームにバインド
+	Bind to frame	フレームに結び付ける
 	Binding	綴じ方向
 	Binding:	綴じ方向:
 	Black	ブラック
@@ -334,7 +334,7 @@
 	Blank Document Presets	空のドキュメントプリセット
 	Bleed	裁ち落とし
 	Bleed and Slug	裁ち落としとスラッグ
-	Bleed Marks	塗り足しマーク
+	Bleed Marks	裁ち落としマーク
 	Bleed out of range	裁ち落としが範囲外です
 	Bleed, no marks	裁ち落としあり、トンボなし
 	Bleed:	裁ち落とし:
@@ -382,8 +382,8 @@
 	Bulleted and Numbered Lists	箇条書きと番号付きリスト
 	Bulleted List	箇条書き
 	Bullets	箇条書き記号
-	Bullets and Numbering	箇条書き記号と番号付け
-	Bullets and Numbering…	箇条書き記号と番号付け…
+	Bullets and Numbering	箇条書きと段落番号
+	Bullets and Numbering…	箇条書きと段落番号…
 	Bullseye	蛇の目
 	Bundled	同梱
 	Bunri-Kinshi	分離禁止処理
@@ -423,13 +423,13 @@
 	Cell Stroke	セルの線
 	Cell Style	セルスタイル
 	Cell Style Options	セルスタイルオプション
-	Cell Style Options…	セルスタイルのオプション…
+	Cell Style Options…	セルスタイルオプション…
 	Cell Styles	セルスタイル
 	Cell Text	セル内のテキスト
 	Cell Type	セルの種類
 	center	中央揃え
 	Center Content	内容を中央に配置
-	Center in frame	フレーム内で中央
+	Center in frame	フレームの中央に配置
 	Centered	中付き
 	Centered tab	中央揃えタブ
 	Change All	すべてを置換
@@ -452,7 +452,7 @@
 	Character Settings	文字設定
 	Character Style	文字スタイル
 	Character Style Options	文字スタイルオプション
-	Character Style Options…	文字スタイルのオプション…
+	Character Style Options…	文字スタイルオプション…
 	Character Style:	文字スタイル:
 	Character Styles panel	文字スタイルパネル
 	Character:	文字:
@@ -537,7 +537,7 @@
 	Col ←	列 ←
 	Col →	列 →
 	Collapse column to icons	列をアイコンに折りたたむ
-	Collapse to Icons	アイコンパネルに折りたたむ
+	Collapse to Icons	アイコンに折りたたむ
 	Collapse {row}	{row} を折りたたむ
 	Collate	部単位でプリント
 	Collect	収集
@@ -547,7 +547,7 @@
 	Color Blindness – Protanopia	色覚シミュレーション (1型2色覚)
 	Color Conversion:	カラー変換:
 	Color font	カラーフォント
-	Color Group Options	カラーグループのオプション
+	Color Group Options	カラーグループオプション
 	Color Group Options…	カラーグループオプション…
 	Color Images	カラー画像
 	Color Mode:	カラーモード:
@@ -951,12 +951,12 @@ grid	Columns:	列:
 	Ellipse	楕円
 	Ellipse Frame Tool	楕円形フレームツール
 	Ellipsis	三点リーダー
-	Em Box Bottom	仮想ボディの下
+	Em Box Bottom	仮想ボディ下
 	Em Box Bottom/Left	仮想ボディの下／左
 	Em Box Center	仮想ボディの中央
 	Em Box Center (Down)	仮想ボディの中央（下）
 	Em Box Height	仮想ボディの高さ
-	Em Box Top	仮想ボディの上
+	Em Box Top	仮想ボディ上
 	Em Box Top/Right	仮想ボディの上／右
 	Em Dash	全角ダッシュ
 	Em Space	全角スペース
@@ -1118,16 +1118,16 @@ grid	Columns:	列:
 	First Rows	最初の行数
 	First Spread	最初のスプレッド
 	Fisheye	蛇の目
-	Fit Content Proportionally	縦横比を保持して内容を合わせる
+	Fit Content Proportionally	縦横比を保って内容をフレームに合わせる
 	Fit Content to Frame	内容をフレームに合わせる
 	Fit content to frame	内容をフレームに合わせる
 	Fit frame height to text	フレームの高さをテキストに合わせる
 	Fit Frame to Content	フレームを内容に合わせる
 	Fit Guides to:	ガイドの適用先:
-	Fit Page in Window	ページ全体
-	Fit proportionally	縦横比を保持して合わせる
-	Fit Selection in Window	選択範囲全体
-	Fit Spread in Window	スプレッド全体
+	Fit Page in Window	ページを全体表示
+	Fit proportionally	縦横比を保って内容をフレームに合わせる
+	Fit Selection in Window	選択範囲を全体表示
+	Fit Spread in Window	スプレッドを全体表示
 	Fit Text	テキストに合わせる
 	Fit to Width	幅に合わせる
 	Fitting	オブジェクトサイズの調整
@@ -1225,23 +1225,23 @@ grid	Columns:	列:
 	Give this command the shortcut you pressed	押したショートカットをこのコマンドに割り当てます
 	Global Light	共通光源
 	Global Light…	共通光源…
-	Glyph Scaling	字形の拡大・縮小
-	Glyph Scaling:	グリフの拡大・縮小:
+	Glyph Scaling	グリフ幅の拡大・縮小
+	Glyph Scaling:	グリフ幅の拡大・縮小:
 	Glyphs…	字形…
 	Go Back	前に戻る
 	Go Forward	次に進む
 	Go To	移動
 	Go to Conflict	競合箇所へ移動
-	Go To First Page	最初のページへ移動
+	Go To First Page	最初のページへ
 	Go to Footnote Reference	脚注参照番号へ移動
 	Go to History State	ヒストリーの状態へ移動
-	Go To Last Page	最後のページへ移動
+	Go To Last Page	最後のページへ
 	Go To Link	リンクへ移動
-	Go To Next Page	次のページへ移動
+	Go To Next Page	次のページへ
 	Go To Page	ページへ移動
 	Go to Page	ページへ移動
 	Go to Page…	ページへ移動…
-	Go To Previous Page	前のページへ移動
+	Go To Previous Page	前のページへ
 	Go to Row	行へ移動
 	Go to Row…	行へ移動…
 	Go To Source	リンク元へ移動
@@ -1338,11 +1338,11 @@ grid	Columns:	列:
 	Hyphenate	ハイフネーション
 	Hyphenate Across Column	段をまたいでハイフネーション
 	Hyphenate Capitalized Words	大文字で始まる単語をハイフネーション
-	Hyphenate Last Word	最後の単語をハイフネーション
+	Hyphenate Last Word	最後の単語もハイフネーション
 	Hyphenation Exceptions	ハイフネーションの例外
 	Hyphenation Settings	ハイフネーション設定
 	Hyphenation Weight	ハイフネーションの重み
-	Hyphenation Zone:	ハイフネーション領域 :
+	Hyphenation Zone:	ハイフネーションゾーン:
 	Hyphenation…	ハイフネーション…
 	hyphens	ハイフン
 	Hyphens and Dashes	ハイフンとダッシュ
@@ -1382,15 +1382,15 @@ grid	Columns:	列:
 	Inches Decimal	デシマルインチ
 	Include	含める
 	Include Bleed	裁ち落としを含める
-	Include document bleed	ドキュメントの塗り足しを含める
+	Include document bleed	ドキュメントの裁ち落としを含める
 	Include IDML	IDML を含める
 	Include Inside Edges	内側エッジを含める
 	Include Paragraph Styles:	含める段落スタイル:
-	Include PDF (Print)	PDF を含める（印刷）
+	Include PDF (Print)	PDF（印刷用）を含める
 	Include Prefix when Numbering Pages	ページ番号にプレフィックスを含める
 	Include Roman Characters	欧文も含める
 	Include Stroke Weight	線の太さを含める
-	Include when exporting	書き出しに含める
+	Include when exporting	書き出し時に含める
 	Increase	増やす
 	Increase Point Size	文字サイズを拡大
 	Increment Every:	グリッドの間隔:
@@ -1447,7 +1447,7 @@ grid	Columns:	列:
 	Inset Spacing	フレーム内マージン
 	Inset spacing	内側の余白
 	Inset:	フレーム内マージン:
-	Inside Gutter:	内側の間隔:
+	Inside Gutter:	内側の段間:
 	Inside:	ノド:
 	Installed	インストール済み
 	Installing…	インストール中…
@@ -1535,7 +1535,7 @@ grid	Columns:	列:
 	layer	レイヤー
 	Layer Options	レイヤーオプション
 	Layer Options for "{name}"…	「{name}」のレイヤーオプション…
-	Layer Options…	レイヤーのオプション…
+	Layer Options…	レイヤーオプション…
 	layers	レイヤー
 	Layout Options	レイアウトオプション
 	Layout/Index	レイアウト/索引
@@ -1645,7 +1645,7 @@ grid	Columns:	列:
 	Mark	記号
 	Mark Positioning	記号の位置調整
 	Markers	マーカー
-	Marks and Bleeds	トンボと塗り足し
+	Marks and Bleeds	トンボと裁ち落とし
 	Match Case	大文字と小文字を区別
 	Matched without change	変更なしで一致
 	Math Expression SVG	数式の SVG
@@ -1668,7 +1668,7 @@ grid	Columns:	列:
 	Menus…	メニュー…
 	Merge Cells	セルを結合
 	Merge Consecutive Borders and Shading	連続する囲み罫と背景色を結合
-	Merge into Active Layer	アクティブなレイヤーに結合
+	Merge into Active Layer	アクティブレイヤーに結合
 	Merge Layers	レイヤーを結合
 	Merge options	結合オプション
 	Metrics	メトリクス
@@ -1728,7 +1728,7 @@ grid	Columns:	列:
 	Move Window	ウィンドウを移動
 	Multiline	複数行
 	Multiple Objects	複数のオブジェクト
-	Multiple records	複数レコード
+	Multiple records	複数のレコード
 	N/A	なし
 	Name (A–Z)	名前 (A–Z)
 	Name with Color Value	カラー値を名前にする
@@ -1768,7 +1768,7 @@ grid	Columns:	列:
 	New Line Style	新規行スタイル
 	New Nested Style	新規入れ子スタイル
 	New Note	新規注釈
-	New Note at Cursor	カーソル位置に新規注釈
+	New Note at Cursor	カーソル位置に新規注釈を追加
 	New Object Style	新規オブジェクトスタイル
 	New Object Style…	新規オブジェクトスタイル…
 	New Page Reference	新規ページ参照
@@ -1833,7 +1833,7 @@ grid	Columns:	列:
 	No printers match.	一致するプリンターがありません。
 	No screen was captured.	画面を取り込めませんでした。
 	No scripts. Add one below.	スクリプトがありません。下で追加してください。
-	No spot inks	特色インキはありません
+	No spot inks	特色インキなし
 	No standard	規格なし
 	No style named {name}	{name} というスタイルはありません
 	No Suggestions	候補なし
@@ -1875,8 +1875,8 @@ grid	Columns:	列:
 count	Number:	数:
 	Numbered List	番号付きリスト
 	Numbering	番号付け
-	Numbering & Section Options	ノンブルとセクション設定
-	Numbering & Section Options…	ノンブルとセクション設定…
+	Numbering & Section Options	ページ番号とセクション設定
+	Numbering & Section Options…	ページ番号とセクション設定…
 	Numbering and Formatting	番号付けと書式
 	Numbers	自動番号
 	Numerator	分子
@@ -1933,7 +1933,7 @@ count	Number:	数:
 	On Release	ボタンを離したとき
 	On Screen:	画面上:
 	On this spread: rasterized areas: {areas} (at {ppi} ppi); affected objects: {objects}.	このスプレッド: ラスタライズされる領域 {areas} ({ppi} ppi)、影響を受けるオブジェクト {objects}。
-	One record	1件のレコード
+	One record	1 件のレコード
 	One-sided	片面
 	only a command of the other kind fits (tool or menu command)	種類の異なるコマンド (ツールまたはメニューコマンド) しか該当しません
 	Only Align First Line to Grid	最初の行のみグリッドに揃える
@@ -1975,7 +1975,7 @@ count	Number:	数:
 	Outer Glow	外側の光彩
 	Output All Blacks Accurately	すべての黒を正確に出力
 	Output All Blacks as Rich Black	すべての黒をリッチブラックで出力
-	Outside Gutter:	外側の間隔:
+	Outside Gutter:	外側の段間:
 	Outside:	小口:
 	Overprint	オーバープリント
 	Overprint [Black] Swatch at 100%	100% の「黒」スウォッチをオーバープリント
@@ -1993,7 +1993,7 @@ count	Number:	数:
 	Page layout for print and screen — fast, open and scriptable.	印刷・画面向けの高速なページレイアウトツールです。オープンで、スクリプトにも対応します。
 	Page margin	ページマージン
 	Page Number:	ページ番号:
-	Page Numbering	ノンブル
+	Page Numbering	ページ番号
 	Page Options	ページオプション
 	Page Order	ページの順序
 	Page Range	ページ範囲
@@ -2031,14 +2031,14 @@ count	Number:	数:
 	Paragraph Formatting Controls	段落形式コントロール
 	Paragraph Layout	段落レイアウト
 	Paragraph Layout:	段落レイアウト:
-	Paragraph Return	改段落
+	Paragraph Return	段落改行
 	Paragraph Rules	段落境界線
 	Paragraph Rules…	段落境界線…
 	Paragraph Shading	段落の背景色
 	Paragraph Spacing Limit:	段落スペース最大値 :
 	Paragraph Style	段落スタイル
-	Paragraph Style Options	段落スタイルのオプション
-	Paragraph Style Options…	段落スタイルのオプション…
+	Paragraph Style Options	段落スタイルオプション
+	Paragraph Style Options…	段落スタイルオプション…
 	Paragraph Style:	段落スタイル:
 	Paragraph Styles panel	段落スタイルパネル
 	Paragraph Symbol	段落記号
@@ -2056,7 +2056,7 @@ count	Number:	数:
 	Parents Fixed	親ページを固定
 	Parents on Top	親ページを上に表示
 	Part of the ArtCraft suite of open creative tools.	オープンな制作ツール群 ArtCraft の一部です。
-	Pass csv, rows, or bytes from the control channel.	制御チャネルから csv、rows または bytes を渡します。
+	Pass csv, rows, or bytes from the control channel.	制御チャネルから csv、rows、bytes のいずれかを渡してください。
 	Paste	ペースト
 	Paste Image	画像をペースト
 	Paste in Place	同じ位置にペースト
@@ -2153,7 +2153,7 @@ count	Number:	数:
 	Print	プリント
 	Print Booklet	小冊子をプリント
 	Print Booklet…	小冊子をプリント…
-	Print each layout separately	レイアウトごとに別々に印刷
+	Print each layout separately	レイアウトごとに分けて印刷
 	Print in grayscale	グレースケールでプリント
 	Print Layer	レイヤーをプリント
 	Print settings	プリント設定
@@ -2172,7 +2172,7 @@ count	Number:	数:
 	Printing Instructions	印刷指示
 	Print…	プリント…
 	Prioritize Adjustment Amount	調整量を優先
-	Process	プロセス
+	Process	プロセスカラー
 	Process Black	プロセスブラック
 	Process Cyan	プロセスシアン
 	Process Magenta	プロセスマゼンタ
@@ -2215,7 +2215,7 @@ count	Number:	数:
 	Recently Used	最近使用した項目
 	Record	レコード
 	Record a key	キーを記録
-	Records per page	ページあたりのレコード
+	Records per page	1 ページあたりのレコード数
 	Recover Documents	ドキュメントを復旧
 	Recovery Data	復旧データ
 	Recovery Progress	復旧の進行状況
@@ -2398,8 +2398,8 @@ count	Number:	数:
 	Save Recovery Data	復旧データを保存
 	Save recovery data every:	復旧データの保存間隔:
 	Save Style	スタイルを保存
-	Save Swatches for Exchange	交換用スウォッチを保存
-	Save Swatches for Exchange…	交換用スウォッチを保存…
+	Save Swatches for Exchange	交換用にスウォッチを保存
+	Save Swatches for Exchange…	交換用にスウォッチを保存…
 	Save TOC Style	目次スタイルを保存
 	Saved as DesignCraft, the document keeps everything.	DesignCraft 形式で保存すると、すべての内容が保持されます。
 	Saved Presets	保存済みプリセット
@@ -2432,7 +2432,7 @@ count	Number:	数:
 	Search styles and commands…	スタイルとコマンドを検索…
 	Search {types}…	{types}を検索…
 	Search:	検索範囲:
-	Search: character or U+code	検索: 文字または U+ コード
+	Search: character or U+code	検索: 文字または U+コード
 	Section	セクション
 	Section Marker	セクションマーカー
 	Section Marker:	セクションマーカー:
@@ -2473,7 +2473,7 @@ count	Number:	数:
 	Select two or more objects (or a group) to make a multi-state object.	複数のステートを持つオブジェクトにするには、2つ以上のオブジェクト (またはグループ) を選択します。
 	Select two or more objects.	オブジェクトを 2 つ以上選択してください。
 	Select Word	単語を選択
-	Select; drag to move the selection to another layer	選択（ドラッグで選択範囲を別のレイヤーへ移動）
+	Select; drag to move the selection to another layer	クリックで選択、ドラッグで選択範囲を別のレイヤーへ移動
 	Selected Text	選択したテキスト
 	selection	選択範囲
 	Selection Attributes	選択範囲の属性
@@ -2524,7 +2524,7 @@ count	Number:	数:
 	Shortcut set (JSON, InDesign text)	ショートカットセット (JSON、InDesign テキスト)
 	Shortcut Sets	ショートカットセット
 	Shortcut:	ショートカット:
-	Show / hide text with this condition	この条件のテキストの表示・非表示を切り替え
+	Show / hide text with this condition	この条件のテキストを表示・非表示
 	Show All Layers	すべてのレイヤーを表示
 	Show All Menu Items	すべてのメニュー項目を表示
 	Show All on Spread	スプレッド内のすべてを表示
@@ -2564,7 +2564,7 @@ count	Number:	数:
 	Show/Hide Link Badge	リンクバッジを表示・非表示
 	Show/Hide Panels	パネルを表示・非表示
 	Show/Hide Panels Except Tools	ツール以外のパネルを表示・非表示
-	Show/Hide Paragraph Break Marks	段落の終わりのマークを表示・非表示
+	Show/Hide Paragraph Break Marks	段落改行マークを表示・非表示
 	Show/Hide Rulers	定規を表示・非表示
 	Show/Hide Style Name Column	スタイル名の列を表示・非表示
 	Show/Hide Tagged Frames	タグ付きフレームを表示・非表示
@@ -2636,7 +2636,7 @@ count	Number:	数:
 	Space Between	間隔を均等
 	Space Between Footnotes:	脚注間の間隔:
 	Space Between Pages:	ページ間の間隔:
-	Space Between Paragraphs Using Same Style	同じスタイルの段落間のスペース
+	Space Between Paragraphs Using Same Style	同じスタイルの段落間の間隔
 	Space Evenly	均等に配置
 	Spacing Options	間隔オプション
 	Span Columns	段抜きと段分割
@@ -2777,7 +2777,7 @@ paragraphLayout	Span Columns	段抜き
 	Table Panel	表パネル
 	Table Style	表スタイル
 	Table Style Options	表スタイルオプション
-	Table Style Options…	表スタイルのオプション…
+	Table Style Options…	表スタイルオプション…
 	Table Styles	表スタイル
 	Table/Convert Cell Type	表/セルの種類を変換
 	Table/Delete	表/削除
@@ -2947,7 +2947,7 @@ paragraphLayout	Span Columns	段抜き
 	Top Left:	左上:
 	Top Margin	上マージン
 	Top of Frame	フレームの上端
-	Top of Page	ページ上端
+	Top of Page	ページの上端
 	Top right	右上
 	Top Right Corner	右上角
 	Top Right:	右上:
@@ -2981,7 +2981,7 @@ paragraphLayout	Span Columns	段抜き
 	Two-sided	両面
 	Two-sided:	両面印刷:
 	Type	書式
-	Type & Tables	書式と表
+	Type & Tables	文字と表
 	Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	ハイフネーション可能な位置に ~ を入れて単語を入力します (例: ex~am~ple)。~ がなければ、その単語はハイフネーションされません。
 	Type on a Path	パス上のテキスト
 	Type on a Path Options	パス上のテキストのオプション
@@ -3027,7 +3027,7 @@ paragraphLayout	Span Columns	段抜き
 	unknown modifier {key}	不明な修飾キー {key}
 	Unlimited	無制限
 	Unlink	リンクを解除
-	Unlock All Layers	すべてのレイヤーのロック解除
+	Unlock All Layers	すべてのレイヤーのロックを解除
 	Unlock All on Spread	スプレッド内のすべてのロックを解除
 	Unlock Zero Point	ゼロ点のロックを解除
 	Unmerge	セルの結合解除
@@ -3050,7 +3050,7 @@ paragraphLayout	Span Columns	段抜き
 	Update Data Source	データソースを更新
 	Update Index	索引を更新
 	Update Link	リンクを更新
-	Update Numbering	ノンブルを更新
+	Update Numbering	ページ番号を更新
 	Update ready. Close {app} to install it.	アップデートの準備ができました。{app} を閉じるとインストールされます。
 	Update Table of Contents	目次を更新
 	Updates are managed by {who}.	アップデートは {who} が管理しています。
@@ -3139,7 +3139,7 @@ paragraphLayout	Span Columns	段抜き
 	Window/Interface Color Theme	ウィンドウ/インターフェイスのカラーテーマ
 	Window/Output	ウィンドウ/出力
 	Window/Panels	ウィンドウ/パネル
-	Window/Type & Tables	ウィンドウ/書式と表
+	Window/Type & Tables	ウィンドウ/文字と表
 	Window/Utilities	ウィンドウ/ユーティリティ
 	Wipe	ワイプ
 	With a Change Format and nothing in Change to, the found text stays and is only formatted	置換形式があり置換文字列が空のときは、検索したテキストはそのままで書式だけが変わります
@@ -3195,7 +3195,7 @@ paragraphLayout	Span Columns	段抜き
 	{count} conflict(s): {names}	競合 {count} 件: {names}
 	{count} document fonts loaded for “{title}”	“{title}”のドキュメントフォントを {count} 個読み込みました
 	{count} found	{count} 件見つかりました
-	{count} glyphs — click to insert at the text cursor	{count}グリフ — クリックでテキストカーソル位置に挿入
+	{count} glyphs — click to insert at the text cursor	{count} 個のグリフ — クリックでテキストカーソル位置に挿入
 	{count} match(es)	{count} 件一致しました
 	{count} of the files to be written already exist. Do you want to replace them?	書き出し先に同じ名前のファイルが {count} 個あります。置き換えますか?
 	{count} replacement(s) made	{count} 件置換しました
@@ -3271,4 +3271,4 @@ paragraphLayout	Span Columns	段抜き
 	⌥-click clears overrides	⌥ を押しながらクリックするとオーバーライドを消去します
 	▲ Modified	▲ 変更済み
 	⚠ Missing	⚠ リンク切れ
-	⚠ out of date	⚠ 要更新
+	⚠ out of date	⚠ 更新が必要

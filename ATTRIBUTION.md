@@ -2433,11 +2433,14 @@ review has been recorded, so the row is listed as a Draft.
 - The app's own Japanese, moved with `tools/export_designcraft.py` from `crates/ui-egui/src/i18n/ja.rs`,
   the Japanese column of `i18n/table.rs` and the contexts in `i18n.rs`, under MIT OR Apache-2.0, by
   DesignCraft contributors, whose credits stay in those files' history. The wording is unchanged,
-  except that `Document Footnote Options...` ends in `...` like its English.
+  except that `Document Footnote Options...` ends in `...` like its English and
+  for the rows below.
 - 1,124 strings the app showed in English and 21 replaced rows (19 that repeated the English and two
   wrong translations, `Text Color` and `Vertical Justification`), translated with Claude Code for
   @con3code from the plain meaning of the English (clean-room), AI-assisted, in the app's existing
   terminology.
+- 69 of the app's rows were then reworded, AI-assisted: 51 of the 164 that #1088 words differently,
+  where @con3code chose the wording of each, and 18 that go with them.
 
 No native-speaker review of these rows is recorded. All that can be are listed in
 `drafts/ja/designcraft.tsv`; overrides of shared strings can't be.
