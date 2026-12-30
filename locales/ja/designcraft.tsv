@@ -11,14 +11,2141 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-	Adjust Layout	レイアウトを調整
-	Adjust Layout…	レイアウトを調整…
+	  Close  	  閉じる  
+	  New file  	  新規ファイル  
+	  OK  	  OK  
+	  Open  	  開く  
+	  Open sample magazine  	  サンプルマガジンを開く  
+	 (auto)	 (自動)
+	(import)	(読み込み)
+	(no attributes)	（属性なし）
+	(no effects)	(効果なし)
+	(Paragraph Font)	(段落のフォント)
+	(Text Color)	(テキストカラー)
+	(Top Level)	(最上位)
+	+ Add Version	+ バージョンを追加
+	1 Parent Character	親1文字分
+	1 Ruby Character	ルビ1文字分
+	1 Ruby Character Aki	1ルビ文字アキ
+	1-2-1 (JIS) Rule	1-2-1(JIS)ルール
+	1-2-1 Aki	1-2-1アキ
+	1/2 Parent Character	親半文字分
+	1/2 Ruby Character	ルビ半文字分
+	90° CCW	90° 反時計回り
+	90° CW	90° 時計回り
+	[Any Style]	[任意のスタイル]
+	[Automatic]	[自動]
+	[Basic Paragraph]	[基本段落]
+	[Basic] (working) ▾	[基本] (作業中) ▾
+	[Black] Overprint	「黒」のオーバープリント
+	[Default]	[初期設定]
+	[No Group]	[グループなし]
+	[No Paragraph Style]	[段落スタイルなし]
+	[None]	[なし]
+	[None] — choose a colour on the ramp.	[なし] — カラーバーでカラーを選択してください。
+	[Same style]	[同じスタイル]
+	A file per layout	レイアウトごとに 1 ファイル
+	A PNG or JPEG file; left empty, the first page is the cover.	PNG または JPEG ファイル。空のままにすると最初のページが表紙になります。
+	A, B, C, D...	A, B, C, D...
+	a, b, c, d...	a, b, c, d...
+	About DesignCraft	DesignCraft について
+	Above/Right	上／右
+	Absolute Colorimetric	絶対比色
+	Absolute Numbering (instead of Section Numbering)	通しノンブル (セクションノンブルの代わり)
+	Absorb Ideographic Space at Line End	全角スペースを行末吸収
+	Accept	採用
+	Accept All	すべて採用
+	Accept All Changes	すべての変更を採用
+	Accept Change	変更を採用
+	Across the Line:	横組み上下／縦組み左右:
+	Activate Document	ドキュメントをアクティブ化
+	Actual Size	実際のサイズ
+	Add an object effect to the selected target	選択した対象にオブジェクト効果を追加
+	Add Anchor	アンカーポイントを追加
+	Add Anchor Point	アンカーポイントを追加
+	Add and remove pages as the primary text frame's story grows and shrinks	主テキストフレームのストーリーの長さに応じてページを追加・削除
+	Add CMYK Swatch	CMYK スウォッチを追加
+	Add Document	ドキュメントを追加
+	Add Document…	ドキュメントを追加…
+	Add Hyphenation Exception	ハイフネーションの例外を追加
+	Add Item	項目を追加
+	Add Page to Spread	スプレッドにページを追加
+	Add Selection	選択範囲を追加
+	Add Selection to Article	選択範囲をアーティクルに追加
+	Add the selection	選択範囲を追加
+	Add to Flex Layout	フレックスレイアウトに追加
+	Add to Previous Spread	前のスプレッドに追加
+	Add Unnamed Colors	名前のないカラーを追加
+	Added	追加済み
+	Added swatch	スウォッチを追加しました
+	Added Text (highlighted)	追加されたテキスト (強調表示)
+	Address:	住所:
 	Adjust font size	フォントサイズを調整
+	Adjust Layout	レイアウトを調整
+	Adjust Layout (objects follow the new page size)	レイアウトを調整 (新しいページサイズに合わせてオブジェクトを調整)
+	Adjust Layout…	レイアウトを調整…
 	Adjust locked content	ロックされたコンテンツを調整
+	Adjust page elements to document changes	ページ要素をドキュメントの変更に合わせて調整
+	Adjust Rotation	ライン揃え
+	Adjust Tsume	ツメの調整
+	Adjustment When Ruby Is Longer Than Parent	ルビが親文字より長い時の調整
+	Advanced	詳細
+	Advanced Character Formats	詳細文字形式
+	Advanced Type	高度な書式
+	After	段落後
+	After First:	単語先頭の最小文字数:
+	After Page	ページの後
+	Agates	アゲート
+	Align away from spine	小口側揃え
+	Align bottom edges	下端を揃える
+	Align Center	中央揃え
+	Align From:	揃えの基準点:
+	Align horizontal centers	水平方向の中心を揃える
+	Align Left Edge	左端揃え
+	Align left edges	左端を揃える
+	Align On:	揃える文字:
+	Align Only First Line to Grid	1 行目のみグリッドに揃える
+	Align right edges	右端を揃える
+	Align Stroke:	線の位置:
+	Align to Baseline Grid	ベースライングリッドに揃える
+	Align to baseline grid	ベースライングリッドに揃える
+	Align to Key Object	基準オブジェクトに揃える
+	Align to Margins	マージンに揃える
+	Align to Object Centers	オブジェクトの中心に揃える
+	Align to Object Edges	オブジェクトの端に揃える
+	Align to Page	ページに揃える
+	Align to Selection	選択範囲に揃える
+	Align to Spread	スプレッドに揃える
+	Align top edges	上端を揃える
+	Align towards spine	ノド側揃え
+	Align vertical centers	垂直方向の中心を揃える
+	Align:	整列:
+	Alignment	揃え
+	Alignment:	揃え:
+	All Classes	すべての分類
+	All Documents	すべてのドキュメント
+	All Inks	すべてのインキ
+	All layouts in one PDF	すべてのレイアウトを 1 つの PDF に
+	All Lines in Paragraph	段落のすべての行
+	All records	すべてのレコード
+	All Spots to Process	すべての特色をプロセスカラーに変換
+	Allow Selected Spread to Shuffle	選択したスプレッドのページの再配置を許可
+	Allow Spread to Shuffle	スプレッドのページ再配置を許可
+	Along the Line:	横組み左右／縦組み上下:
+	Alpha Channel	アルファチャンネル
+	Alt-click clears overrides	Alt を押しながらクリックするとオーバーライドを消去します
+	Alternate Layout Options…	別レイアウトオプション…
+	Alternating Row Fills	行の交互塗り
+	Anchor Point(s)	アンカーポイント
+	Anchored Object	アンカー付きオブジェクト
+	Anchored Object Options	アンカー付きオブジェクトのオプション
+	Anchored Object Options…	アンカー付きオブジェクトのオプション…
+	Anchored Objects	アンカー付きオブジェクト
+	Any Previous Level	任意の上位レベル
+	Anywhere	任意の位置
+	Appearance of Black	黒の表現
+	Applies to fill	適用先: 塗り
+	Applies to text	適用先: テキスト
+	Apply "{name}", Clear Overrides	"{name}" を適用、オーバーライドを消去
+	Apply Attributes (Eyedropper	属性を適用 (スポイト
+	Apply Attributes (Eyedropper)	属性を適用 (スポイト)
+	Apply Bullets	箇条書きを適用
+	Apply Cell Style	セルスタイルを適用
+	Apply Color	カラーを適用
+	Apply Color (,)	カラーを適用 (,)
+	Apply Condition	条件を適用
+	Apply Gradient	グラデーションを適用
+	Apply Gradient (.)	グラデーションを適用 (.)
+	Apply Next Style	次のスタイルを適用
+	Apply None	カラーなしを適用
+	Apply None (/)	カラーなしを適用 (/)
+	Apply Normal	通常の位置を適用
+	Apply Numbers	段落番号を適用
+	Apply Object Style	オブジェクトスタイルを適用
+	Apply Paragraph Style	段落スタイルを適用
+	Apply Parent	親ページを適用
+	Apply Parent to Pages	ページに親ページを適用
+	Apply Parent to Pages…	ページに親ページを適用…
+	Apply Style to Selection	選択範囲にスタイルを適用
+	Apply Style:	適用するスタイル:
+	Apply Subscript	下付きを適用
+	Apply Superscript	上付きを適用
+	Apply Table Style	表スタイルを適用
+	Apply the changes; objects follow the new page size and margins	変更を適用し、オブジェクトを新しいページサイズとマージンに合わせます
+	Apply to All Spreads	すべてのスプレッドに適用
+	Apply to Stroke	線に適用
+	Apply To:	適用先:
+	Arabic	アラビア語
+	Arrangement	配置
+	Art	アートボックス
+	ArtCraft App Page	ArtCraft アプリページ
+	ArtCraft App Page…	ArtCraft アプリページ…
+	ArtCraft Website	ArtCraft ウェブサイト
+	ArtCraft Website…	ArtCraft ウェブサイト…
+	Article Options	アーティクルのオプション
+	Articles	アーティクル
+	Ascent	アセント
+	At End of Document	ドキュメントの末尾
+	At Least	最小値
+	At Start of Document	ドキュメントの先頭
+	At Start/End of Paragraph	段落の始めと終わり
+	Attributes	属性
+	Auto Align at Line Start/End	自動行頭／行末揃え
+	Auto Leading:	自動行送り:
+	Auto Rename	自動で名前を変更
+	Auto Size	自動サイズ
+	Auto Tate-chu-yoko Settings	自動縦中横設定
 	Auto-adjust margins to page size changes	ページサイズの変更に合わせてマージンを自動調整
+	Auto-Collapse Iconic Panels	アイコンパネルを自動的に折りたたむ
+	Auto-Fit	自動サイズ調整
+	Autocorrect	自動修正
+	Automatic Chapter Numbering	自動章番号
+	Automatic Page Numbering	自動ページ番号
+	Back	戻る
+	Balance Columns	段を均等化
+	Balance Ragged Lines	行末を調整
+	Bar	バー
+	Barbed	かぎ付き
+	Base Color:	ベースカラー:
+	Based on Parent:	基準親ページ:
+	Based On:	基になるスタイル:
+	Baseline Grid	ベースライングリッド
+	Baseline Options	ベースラインオプション
+	Baseline Shift:	Baseline Shift:
+	Basic Attributes	基本属性
+	Basic Blending	基本的な描画モード
+	Basic Character Formats	文字の基本書式
+	Basic Feather	基本ぼかし
+	Before	段落前
+	Before Last:	単語末尾の最小文字数:
+	Before Page	ページの前
+	Below/Left	下／左
+	Better Spacing	スペースを優先
+	Between syllables (not only at spaces)	音節間で改行 (スペース以外も可)
+	Bevel	面取り
+	Bevel and Emboss	ベベルとエンボス
+	Beveled Rectangle	角を面取りした長方形
+	Bind to frame	フレームにバインド
+	Binding	綴じ方向
+	Binding:	綴じ方向:
+	Black	ブラック
+	Black Circle	黒丸
+	Black Triangle	黒三角
+	Blank Document Presets	空のドキュメントプリセット
+	Bleed	裁ち落とし
+	Bleed and Slug	裁ち落としとスラッグ
+	Bleed Marks	塗り足しマーク
+	Bleed:	裁ち落とし:
+	Blending	描画モード
+	Blinds	ブラインド
+	Body Rows	本体行
+	Book	ブック
+	Book Name:	ブック名:
+	Book numbering or TOC needs updating: save the TOC, Update Numbering or Refresh Table of Contents.	ブックのページ番号または目次の更新が必要です。目次を保存するか、ページ番号または目次を更新してください。
+	Book Table of Contents refreshed.	ブックの目次を更新しました。
+	Bookmarks	ブックマーク
+	Border	囲み線
+	Both Sides	両サイド
+	bottom	下
+	Bottom Edge:	下端:
+	Bottom Inset	下インセット
+	Bottom Left Corner	左下角
+	Bottom Left:	左下:
+	Bottom Right Corner	右下角
+	Bottom Right:	右下:
+	Bounding Box (All Layers)	バウンディングボックス（すべてのレイヤー）
+	Bounding Box (Visible Layers Only)	バウンディングボックス（表示レイヤーのみ）
+	Box	ボックス
+	Break Link to Style	スタイルへのリンクを解除
+	Bring Forward	1つ前面へ
+	Bullet Character	箇条書き記号
+	Bullet Character:	箇条書き記号:
+	Bulleted & Numbered Lists	箇条書き
+	Bulleted and Numbered Lists	箇条書きと番号付きリスト
+	Bulleted List	箇条書き
+	Bullets	箇条書き記号
+	Bullets and Numbering	箇条書き記号と番号付け
+	Bullets and Numbering…	箇条書き記号と番号付け…
+	Bullseye	蛇の目
+	Bundled	同梱
+	Bunri-Kinshi	分離禁止処理
+	Business Card	名刺
+	Butt	平型
+	Buttons	ボタン
+	Buttons act in interactive PDF export.	ボタンは書き出したインタラクティブ PDF 内で機能します。
+	Buttons and Forms	ボタンとフォーム
+	Can't Open the File	ファイルを開けません
+	Can't Place the File	ファイルを配置できません
+	Cannot be edited	編集不可
+	Cap Height	大文字の高さ
+	Cap:	線端:
+	Captions	キャプション
+	Capture	取り込み
+	Case sensitive	大文字と小文字を区別
+	Case:	Case:
+	Cell edges	セルの境界線
+	Cell Fill	セルの塗り
+	Cell Options	セルオプション
+	Cell Stroke	セルの線
+	Cell Style	セルスタイル
+	Cell Style Options…	セルスタイルのオプション…
+	Cell Text	セル内のテキスト
+	Cell Type	セルの種類
+	center	中央揃え
+	Center Content	内容を中央に配置
+	Center in frame	フレーム内で中央
+	Centered	中付き
+	Centered tab	中央揃えタブ
+	Change All	すべてを置換
+	Change All (Object	すべてを置換 (オブジェクト
+	Change All (Object)	すべてを置換 (オブジェクト)
+	Change Case	大文字・小文字を変更
+	Change Format Settings	置換形式の設定
+	Change Format:	置換形式 :
+	Change To	置換後の文字列
+	Change to:	置換後の文字列:
+	Change/Find	置換して検索
+	Changes	変更
+	Character Color	文字カラー
+	Character Formatting	文字の書式
+	Character Formatting Controls	文字形式コントロール
+	Character Settings	文字設定
+	Character Style Options	Character Style Options
+	Character Style Options…	文字スタイルのオプション…
+	Character Style:	文字スタイル:
+	Character Styles panel	文字スタイルパネル
+	Character:	文字:
+	Characters	文字
+	characters	文字
+	Characters After Break:	最終行の最小文字数:
+	Characters Before Break:	1 行目の最小文字数:
+	Characters:	文字数：
+	chars	指定文字
+	Check Box	チェックボックス
+	Check Spelling	スペルチェック
+	Checked by default	デフォルトでチェック済み
+	Checking	確認中
+	Chinese	中国語
+	Choices	選択肢
+	Choke:	チョーク:
+	Choose a destination paragraph.	参照先の段落を選択してください。
+	Choose a link.	リンクを選択してください。
+	Choose a text anchor.	テキストアンカーを選択してください。
+	Choose at least one layout.	レイアウトを 1 つ以上選択してください。
+	Choose Image…	画像を選択…
+	Ciceros	シセロ
+	Circle	円
+	Circle - Solid	塗りつぶしの円
+	Class:	クラス:
+	Clear	消去
+	Clear All	すべてを消去
+	Clear Conveyor	コンベヤーを消去
+	Clear Frame Fitting Options	フレーム調整オプションを消去
+	Clear Overrides	オーバーライドを消去
+	Clear overrides	個別の変更を消去
+	Clear Recent Files	最近使用したファイルをクリア
+	Clear Rotation	回転を解除
+	Clear specified attributes	指定した属性を消去
+	Clear Transformations	変形を消去
+	Click a line to include or exclude it. Double-click selects all outer or all inner lines; triple-click selects or clears all.	線をクリックすると、含めるか除外するかを切り替えます。ダブルクリックで外側または内側の線をすべて選択し、トリプルクリックですべてを選択または解除します。
+	Click to pin the object relative to the page edge.	クリックすると、オブジェクトをページの端を基準に固定します。
+	Clip to Frame	フレームでクリップ
+	Clipping Path	クリッピングパス
+	Clipping Path…	クリッピングパス…
+	Close Book	ブックを閉じる
+	Close Library	ライブラリを閉じる
+	Close Other Panels in Group	グループ内の他のパネルを閉じる
+	Close panel window	パネルウィンドウを閉じる
+	Close Path	パスを閉じる
+	Close Tab Group	タブグループを閉じる
+	Closed Path	閉じたパス
+	CMYK	CMYK
+	Col ←	列 ←
+	Col →	列 →
+	Collapse to Icons	アイコンパネルに折りたたむ
+	Collect	収集
+	Collect objects with the Content Collector (B); place them with the Content Placer.	コンテンツ収集ツール (B) でオブジェクトを収集し、コンテンツ配置ツールで配置します。
+	Color	カラー
+	Color Blindness – Deuteranopia	色覚シミュレーション (2型2色覚)
+	Color Blindness – Protanopia	色覚シミュレーション (1型2色覚)
+	Color font	カラーフォント
+	Color Group Options	カラーグループのオプション
+	Color Group Options…	カラーグループオプション…
+	Color Mode:	カラーモード:
+	Color spectrum	カラースペクトル
+	Color Theme:	カラーテーマ:
+	Color Type:	カラータイプ:
+	Color:	カラー:
+	Colors and Inks	カラーとインキ
+	Colour Picker	カラーピッカー
+	Column	列
+	Column Break	改段
+	Column Gutter	列間隔
+	Column Rules	段落境界線
+	Column Separator	列分解文字
+	Column spacing	列の間隔
+	Column Width	列の幅
+	Columns	列数
+	Columns first	列を優先
+	Columns:	段:
+grid	Columns:	列:
+	Comb	くし状
+	Combo Box	コンボボックス
+	Comma	カンマ
+	Commercial Printing	商業印刷
+	Community & Project Links	コミュニティとプロジェクトのリンク
+	Company:	会社名:
+	Composer	組版方式
+	Composer:	組版方式:
+	Composition	組版
+	Compress images	画像を圧縮
+	Condition Options…	条件オプション…
+	Conditional Text	条件付きテキスト
+	Conditions	条件
+	Constrain proportions	縦横比を固定
+	Constrain proportions for width and height	幅と高さの比率を固定
+	Contact:	連絡先:
+	Container	コンテナー
+	Content	内容
+	Content Fitting	内容のサイズ調整
+	Content In Front	内容を前面へ
+	Content:	コンテンツ:
+	Contextual Alternates	文脈に応じた代替グリフ
+	Contextual Task Bar	状況に応じたタスクバー
+	Continue from Previous Number	前の番号から継続
+	Continue Numbering	番号の継続
+	Control	コントロール
+	Controlled by Parent	親ページで制御
+	Convert Bullets and Numbering to Text	箇条書きと段落番号をテキストに変換
+	Convert Cell to Graphic Cell	セルをグラフィックセルに変換
+	Convert Cell to Graphic Cell…	セルをグラフィックセルに変換…
+	Convert Cell to Text Cell	セルをテキストセルに変換
+	Convert Cell Type	セルの種類を変換
+	Convert Color	カラーを変換
+	Convert Direction Point	方向点を変換
+	Convert Note to Text	注釈をテキストに変換
+	Convert Point	ポイントを切り換え
+	Convert Point:	ポイントを変換:
+	Convert Points	ポイントを変換
+	Convert Selection to Multi-State Object	選択範囲を複数ステートのオブジェクトに変換
+	Convert Shape	図形を変換
+	Convert Shape:	シェイプを変換:
+	Convert Table to Text	表をテキストに変換
+	Convert Table to Text…	表をテキストに変換…
+	Convert Text to Table	テキストを表に変換
+	Convert Text to Table…	テキストを表に変換…
+	Convert to Button	ボタンに変換
+	Convert to Flex Layout	フレックスレイアウトに変換
+	Convert to Form Field	フォームフィールドに変換
+	Convert to Liquid Guide	リキッドガイドに変換
+	Convert to Note	注釈に変換
+	Convert to Object	オブジェクトに変換
+	Convert to Text	テキストに変換
+	Convert Variable to Text	変数をテキストに変換
+	Conveyor	コンベヤー
+	Copies:	部数:
+	Copy Link(s	リンクをコピー (
+	Copy Link(s) To…	リンクを指定先にコピー…
+	Copyright Symbol	著作権記号
+	Corner	角
+	Corner Options	角のオプション
+	Corner Options…	角のオプション…
+	Corner Shape	角のシェイプ
+	Corner Size and Shape	角のサイズとシェイプ
+	Corner Size and Shape:	角のサイズとシェイプ:
+	Corners:	角:
+	Count	件数を集計
+	Count:	繰り返し数:
+	Cover	カバー
+	Cover Image:	表紙画像 :
+	Create Alternate Layout	別レイアウトを作成
+	Create Alternate Layout…	別レイアウトを作成…
+	Create as a grid	グリッドとして作成
+	Create Flex Layout	フレックスレイアウトを作成
+	Create Frame	フレームを作成
+	Create Guides	ガイドを作成
+	Create Guides…	ガイドを作成…
+	Create Line	線を作成
+	Create Merged Document…	結合ドキュメントを作成…
+	Create New Layer	新規レイヤーを作成
+	Create new page	新規ページを作成
+	Create New Style	新規スタイルを作成
+	Create new style	新規スタイルを作成
+	Create New Style from Selection	選択範囲から新規スタイルを作成
+	Create Outlines	アウトラインを作成
+	Create Path	パスを作成
+	Create Printing Instructions	印刷指示を作成
+	Create Table	表を作成
+	Create Table…	表を作成…
+	Croatian	クロアチア語
+	Crop	切り抜き範囲
+	Crop Amount	トリミング量
+	Crop Marks	トンボ
+	Crop to:	切り抜き範囲:
+	Cross-Reference Format	相互参照の書式
+	Cross-Reference Formats	相互参照の書式
+	Cross-References	相互参照
+	Crossed Diagonal Lines	交差する斜線
+	Current Document	現在のドキュメント
+	Current Page Number	現在のページ番号
+	Cursor Key:	カーソルキー:
+	Curved	曲線
+	Custom Page Size…	カスタムページサイズ…
+	Custom Tracking/Kerning	カスタムのトラッキング・カーニング
+	Cut	カット
+	Czech	チェコ語
+	Danish	デンマーク語
+	Dark	暗い
+	Dark Green	ダークグリーン
+	Data Merge	データ結合
+	Data Merge Fields	データ結合フィールド
+	Decorative	装飾
+	Decrease Point Size	文字サイズを縮小
+	Default	デフォルト
+	Default Figure Style	デフォルトの数字スタイル
+	Default Fill and Stroke	塗りと線をデフォルトに戻す
+	Default Fill and Stroke (D)	塗りと線をデフォルトに戻す (D)
+	Default Rules	既定の規則
+	Default View:	デフォルトの表示:
+	Define Cross-Reference Format	相互参照の書式を定義
+	Define Cross-Reference Format…	相互参照の書式を定義…
+	Define Lists	リストを定義
+	Define Lists…	リストを定義…
+	Define Text Variable	テキスト変数を定義
+	Define Text Variable…	テキスト変数を定義…
+	Delete All Guides on Spread	スプレッド上のガイドをすべて削除
+	Delete Alternate Layout	別レイアウトを削除
+	Delete Anchor Point	アンカーポイントを削除
+	Delete Article	アーティクルを削除
+	Delete Bookmark	ブックマークを削除
+	Delete Column	列を削除
+	Delete Condition	条件を削除
+	Delete DTD	DTD を削除
+	Delete Endnote	文末脚注を削除
+	Delete Footnote	脚注を削除
+	Delete Guide	ガイドを削除
+	Delete Hyperlink	ハイパーリンクを削除
+	Delete Item	項目を削除
+	Delete List	リストを削除
+	Delete Note	注釈を削除
+	Delete Page	ページを削除
+	Delete Pages	ページを削除
+	Delete Paragraph Style	段落スタイルを削除
+	Delete Parent	親ページを削除
+	Delete Point(s)	ポイントを削除
+	Delete Preset	プリセットを削除
+	Delete Row	行を削除
+	Delete selected pages	選択したページを削除
+	Delete Spread	スプレッドを削除
+	Delete Stroke Style	線スタイルを削除
+	Delete Swatch	スウォッチを削除
+	Delete Tab	タブを削除
+	Delete Table	表を削除
+	Delete Tag	タグを削除
+	Delete Text	テキストを削除
+	Delete Text Variable	テキスト変数を削除
+	Delete Type from Path	パス上のテキストを削除
+	Delete Unused Layers	未使用のレイヤーを削除
+	Delete Workspace…	ワークスペースを削除…
+	Deleted	削除済み
+	Depth:	深さ:
+	Descent	ディセント
+	DesignCraft	DesignCraft
+	DesignCraft on GitHub	GitHub の DesignCraft
+	DesignCraft on GitHub…	GitHub の DesignCraft…
+	DesignCraft Website	DesignCraft ウェブサイト
+	DesignCraft Website…	DesignCraft ウェブサイト…
+	Desired	目標値
+	Desktop Printing	オフィス印刷
+	Detach All Objects from Parent	すべてのオブジェクトを親ページから分離
+	Detect Edges	輪郭を検出
+	Diagonal In Front	斜線を前面へ
+	Diagonal Line from Top Left to Bottom Right	左上から右下への斜線
+	Diagonal Line from Top Right to Bottom Left	右上から左下への斜線
+	Diagonal Lines…	斜線…
+	Dialog	ダイアログ
+	Dictionary	辞書
+	Differs from this document	このドキュメントと異なります
+	Diffused	拡散
+	Digital Publishing	デジタル出版
+	digits	数字
+	Digits:	数字：
+	Dimensions Include Stroke Weight	寸法に線の太さを含める
+	Directional Feather	方向別ぼかし
+	discord.gg/artcraft — help, feedback and show-and-tell	discord.gg/artcraft — サポート・ご意見・作品紹介
+	Discretionary Hyphen	任意ハイフン
+	Display All Blacks Accurately	すべての黒を正確に表示
+	Display All Blacks as Rich Black	すべての黒をリッチブラックで表示
+	Display Border if Paragraph Splits Across Frames/Columns	段落がフレームや段をまたぐときに囲み罫を表示
+	Display Performance	表示品質
+	Dissolve	ディゾルブ
+	Distance from Parent:	親文字からの間隔:
+	Distance:	距離:
+	Distribute	均等に配置
+	Distribute Columns Evenly	列幅を均等化
+	Distribute Rows Evenly	行の高さを揃える
+	Distribute ↔	均等に配置 ↔
+	Distribute ↕	均等に配置 ↕
+	Do Not Align to Baseline Grid	ベースライングリッドに揃えない
+	Do not Print or Export	印刷・書き出ししない
+	Dock Panel	パネルをドックに戻す
+	Dock panel	パネルをドックに戻す
+	Document	ドキュメント
+	document	ドキュメント
+	Document Chapter Numbering	ドキュメントの章番号
+	Document CMYK	ドキュメントの CMYK
+	Document Endnote Options	ドキュメントの文末脚注オプション
+	Document Endnote Options…	ドキュメントの文末脚注オプション…
+	Document Footnote Options	ドキュメントの脚注オプション
+	Document Footnote Options...	ドキュメントの脚注オプション...
+	Document Footnote Options…	ドキュメントの脚注オプション…
+	Document Grid	ドキュメントグリッド
+	Document Name	ドキュメント名
+	Document Preferences	ドキュメントの環境設定
+	Document Presets	ドキュメントプリセット
+	Document Recovery Data	ドキュメント復旧データ
+	Document RGB	ドキュメントの RGB
+	Document Setup	ドキュメント設定
+	Document Setup…	ドキュメント設定…
+	Document…	ドキュメント…
+	Don't show again	今後表示しない
+	Double Circle	二重丸
+	Double Column	2 列
+	Double Left Quotation Marks	左二重引用符
+	Double Right Quotation Marks	右二重引用符
+	Draw Missing Glyphs from Fallback Fonts	欠落グリフを代替フォントで表示
+	Draw:	描画:
+	Drop Cap Number of Lines	ドロップキャップの行数
+	Drop Cap One or More Characters	ドロップキャップの文字数
+	Drop Caps	ドロップキャップ
+	Drop Caps and Nested Styles	ドロップキャップと入れ子
+	Drop Caps and Nested Styles…	ドロップキャップと先頭文字スタイル…
+	Drop Chars	ドロップ文字数
+	Drop Lines	ドロップ行数
+	dropcap	ドロップキャップ
+	Duplicate Alternate Layout	別レイアウトを複製
+	Duplicate Layer "{name}"	レイヤー「{name}」を複製
+	Duplicate Parent Spread	親スプレッドを複製
+	Duplicate Spread	スプレッドを複製
+	Duplicate Spread at End of Document	ドキュメントの最後にスプレッドを複製
+	Dutch: 2005 Reform	オランダ語: 2005年正書法改訂
+	Dynamic Spelling	自動スペルチェック
+	Edit "{name}"…	"{name}" を編集…
+	Edit Endnote	文末脚注を編集
+	Edit in Story Editor	ストーリーエディターで編集
+	Edit Note	注釈を編集
+	Edit Page	ページを編集
+	Edit page size	ページサイズを編集
+	Edit Parents	親ページを編集
+	Edit Story	ストーリーを編集
+	Edit the gradient's stops in the Gradient panel.	グラデーションの分岐点はグラデーションパネルで編集します。
+	Edit/Spelling	編集/スペルチェック
+	Edit/Transparency Blend Space	編集/透明合成のカラースペース
+	Edit/Transparency Flattener Presets	編集/透明の統合プリセット
+	Editorial	エディトリアル
+	Effects for:	効果 :
+	Effects: Drop Shadow	効果: ドロップシャドウ
+	Effects…	効果…
+	Ellipse	楕円
+	Ellipsis	三点リーダー
+	Em Box Bottom	仮想ボディの下
+	Em Box Bottom/Left	仮想ボディの下／左
+	Em Box Center	仮想ボディの中央
+	Em Box Center (Down)	仮想ボディの中央（下）
+	Em Box Height	仮想ボディの高さ
+	Em Box Top	仮想ボディの上
+	Em Box Top/Right	仮想ボディの上／右
+	Em Dash	全角ダッシュ
+	Em Space	全角スペース
+	Email	メール
+	Email:	メール:
+	Embed Link	リンクを埋め込み
+	Embedded	埋め込み済み
+	emSpace	全角スペース
+	En Dash	二分ダッシュ
+	En Space	二分スペース
+	Enable Autocorrect	自動修正を有効化
+	Enable Dynamic Spelling (underline misspelled words)	自動スペルチェックを有効化 (スペルミスのある単語に下線)
+	End Opacity:	終了の不透明度:
+	End:	終了位置:
+	Endnotes	文末脚注
+	English: Canadian	英語: カナダ
+	English: UK	英語: 英国
+	English: USA	英語: 米国
+	enSpace	二分スペース
+	Enter a single page number; one page is placed at a time	ページ番号を 1 つ入力してください。一度に配置できるのは 1 ページです
+	Enter a style name.	スタイル名を入力してください。
+	Entire Book	ブック全体
+	Entire Book preserves Book document order.	ブック全体ではブック内のドキュメント順を保持します。
+	Entire Book updates numbering and TOC layout automatically. Close other Book documents before updating.	ブック全体のページ番号と目次レイアウトを自動更新します。更新前に他のブックドキュメントを閉じてください。
+	Entire Pasteboard	ペーストボード全体
+	Entire Publication	出版物全体
+	EPUB and HTML	EPUB と HTML
+	Equal Aki	均等アキ
+	error	エラー
+	errors	エラー
+	Esperanto	エスペラント語
+	Essentials	基本
+	Essentials Classic	基本（クラシック）
+	Exactly	固定値
+	Exclude Overlap	重なりを除外
+	Expand Panels	パネルを展開
+	Export Book to PDF…	ブックを PDF に書き出し…
+	Export EPUB	EPUB を書き出し
+	Export EPUB (Fixed Layout	EPUB を書き出し (固定レイアウト
+	Export EPUB (Fixed Layout)	EPUB を書き出し (固定レイアウト)
+	Export EPUB (Fixed Layout)…	EPUB を書き出し (固定レイアウト)…
+	Export EPUB (Reflowable	EPUB を書き出し (リフロー
+	Export EPUB (Reflowable)	EPUB を書き出し (リフロー)
+	Export EPUB (Reflowable)…	EPUB を書き出し (リフロー)…
+	Export EPUB…	EPUB を書き出し…
+	Export HTML	HTML を書き出し
+	Export HTML…	HTML を書き出し…
+	Export IDML	IDML を書き出し
+	Export IDML…	IDML を書き出し…
+	Export Layouts and Versions	レイアウトとバージョンを書き出し
+	Export Layouts and Versions…	レイアウトとバージョンを書き出し…
+	Export Layout…	レイアウトを書き出し…
+	Export Page as PNG	ページを PNG で書き出し
+	Export Page as PNG…	ページを PNG で書き出し…
+	Export PDF (Interactive)	インタラクティブ PDF を書き出し
+	Export PDF (Interactive)…	インタラクティブ PDF を書き出し…
+	Export PDF…	PDF を書き出し…
+	Export Selection as Snippet	選択範囲をスニペットとして書き出し
+	Export Tagging	書き出し用タグ設定
+	Export Text	テキストを書き出し
+	Export Text…	テキストを書き出し…
+	Export XML	XML を書き出し
+	Export XML…	XML を書き出し…
+	Extend Text Selection	テキストの選択範囲を拡張
+	Extra Large	特大
+	Extra Small	極小
+	Extras	表示補助
+	Eyedropper: drag it onto the page	スポイト : ページにドラッグ
+	Facing Pages	見開きページ
+	Fade	フェード
+	Fancy	装飾
+	Farsi	ペルシア語
+	Fast Display	高速表示
+	Fax:	FAX:
+	Feather Width:	ぼかしの幅:
+	Feather Widths	ぼかしの幅
+	Fewer Hyphens	ハイフンを減らす
+	Fewer Options	オプションを減らす
+	Figure Space	数字幅スペース
+	Figure Style:	Figure Style:
+	File Handling	ファイルの取り扱い
+	File Info	ファイル情報
+	File/Export	ファイル/書き出し
+	Files to export: {n}	書き出すファイル: {n}
+	Fill (X)	塗り (X)
+	Fill Frame Proportionally	フレーム全体を内容で埋める
+	Fill proportionally	フレーム全体を内容で埋める
+	Fill with Placeholder Text	仮テキストで埋める
+	Filters:	フィルター:
+	Find All	すべてを検索
+	Find by Script Label	スクリプトラベルで検索
+	Find Format Settings	検索形式の設定
+	Find Format:	検索形式 :
+	Find Object	オブジェクトを検索
+	Find What	検索する文字列
+	Find what:	検索する文字列:
+	Find/Change	検索と置換
+	Find/Change…	検索と置換…
+	Find/Replace Font	フォントの検索と置換
+	Find/Replace Font…	フォントの検索と置換…
+	Finnish	フィンランド語
+	First Baseline	最初のベースライン
+	First Line Indent:	最初の行のインデント:
+	First Line Left Indent	1行目左インデント
+	First Object Above	最前面のオブジェクト
+	First Page	最初のページ
+	First Spread	最初のスプレッド
+	Fisheye	蛇の目
+	Fit Content Proportionally	縦横比を保持して内容を合わせる
+	Fit Content to Frame	内容をフレームに合わせる
+	Fit content to frame	内容をフレームに合わせる
+	Fit frame height to text	フレームの高さをテキストに合わせる
+	Fit Frame to Content	フレームを内容に合わせる
+	Fit Guides to:	ガイドの適用先:
+	Fit Page in Window	ページ全体
+	Fit proportionally	縦横比を保持して合わせる
+	Fit Selection in Window	選択範囲全体
+	Fit Spread in Window	スプレッド全体
+	Fit Text	テキストに合わせる
+	Fit to Width	幅に合わせる
+	Fitting	オブジェクトサイズの調整
+	Fitting:	オブジェクトサイズの調整:
+	Fixed Number	固定数
+	Fixed Width	固定幅
+	Flattener preset	透明分割プリセット
+	Flattener Preview	透明の統合プレビュー
+	Flex End	フレックス終了
+	Flex Layout	フレックスレイアウト
+	Flex Layout Options	フレックスレイアウトオプション
+	Flex Start	フレックス開始
+	Float Panel	パネルをフローティング表示
+	Float panel	パネルをフローティング表示
+	Float Tab Group	タブグループをフローティング表示
+	Flush Space	行末調整スペース
+	Font Family:	フォントファミリー:
+	Font Style:	フォントスタイル:
+	Fonts in Document	ドキュメント内のフォント
+	Fonts in Document: {count}    Missing: {missing}	ドキュメント内のフォント: {count}    欠落: {missing}
+	Footer Rows	フッター行
+	Footnote Formatting	脚注の書式
+	Footnote Options	脚注オプション
+	Footnote Reference	脚注参照番号
+	Footnote Reference Number in Text	本文中の脚注参照番号
+	Footnote Text	脚注テキスト
+	Footnotes	脚注
+	for	に対して
+	Force	強制
+	Forced Line Break	強制改行
+	forcedLineBreak	強制改行
+	Form Field	フォームフィールド
+	Form Fields	フォームフィールド
+	Formatting affects container (J)	書式をフレームに適用 (J)
+	Formatting affects text (J)	書式をテキストに適用 (J)
+	Found	見つかりました
+	Frame Break	改フレーム
+	Frame Edges	フレーム枠
+	Frame Fitting	フレーム内のオブジェクトサイズの調整
+	Frame Fitting Options	フレームのオブジェクトサイズの調整オプション
+	Frame Fitting Options…	フレームのオブジェクトサイズの調整オプション…
+	French: Canadian	フランス語: カナダ
+	Full Justify	両端揃え
 	Full-Width Line-End Punctuation	行末約物全角
+	Gap Color:	すき間のカラー:
+	Gap Tint:	すき間の濃淡:
+	Generate Index	索引を生成
+	Generate Index…	索引を生成…
+	Generate Live Caption	ライブキャプションを生成
+	Generate QR Code	QR コードを生成
+	Generate QR Code…	QR コードを生成…
+	Generate Static Caption	静的キャプションを生成
+	German: 2006 Reform	ドイツ語: 2006年正書法改訂
+	German: Swiss 2006 Reform	ドイツ語: スイス 2006年正書法改訂
+	Get help, share your layouts and shape what we build next.	サポートを受け、レイアウトを共有し、今後の開発に参加できます。
+	Get Story	ストーリーを取得
+	Get Table	表を取得
+	Global Light	共通光源
+	Global Light…	共通光源…
+	Glyph Scaling:	グリフの拡大・縮小:
+	Glyphs…	字形…
+	Go Back	前に戻る
+	Go Forward	次に進む
+	Go To	移動
+	Go To First Page	最初のページへ移動
+	Go to Footnote Reference	脚注参照番号へ移動
+	Go To Last Page	最後のページへ移動
+	Go To Link	リンクへ移動
+	Go To Next Page	次のページへ移動
+	Go To Page	ページへ移動
+	Go to Page	ページへ移動
+	Go to Page…	ページへ移動…
+	Go To Previous Page	前のページへ移動
+	Go to Row	行へ移動
+	Go to Row…	行へ移動…
+	Go To Source	リンク元へ移動
+	Go To URL	URL へ移動
+	Gold	ゴールド
+	Gradient Feather	グラデーションぼかし
+	Gradient Stops	グラデーション分岐点
+	graphic	グラフィック
+	Graphic…	グラフィック…
+	Greek	ギリシャ語
+	GREP	GREP
+	GREP Style	GREP スタイル
+	GREP Styles	GREP スタイル
+	GREP Styles…	正規表現スタイル…
+	Grid Alignment:	グリッド揃え:
+	Grid Settings	グリッド設定
+	Gridify	グリッド化
+	Grids	グリッド
+	Grids & Guides	グリッドとガイド
+	Grids in Back	グリッドを背面に表示
+	Group Ruby	グループルビ
+	Group Tab Group with	タブグループを次とグループ化
+	Group Transparency	グループの透明
+	Group with	次とグループ化
+	Group:	グループ:
+	Guide-Based	ガイド基準
+	Guide-based	ガイド基準
+	Guides & Pasteboard	ガイドとペーストボード
+	Gutter	段間
+	Gutter:	間隔:
+	Gyoudori:	行取り:
+	H	歯
+	H&J Violations	H&J の制約違反
+	H:	高さ:
+	Hair Space	極細スペース
 	Half-Width Line-End Punctuation	行末約物半角
+	Hanging Type:	ぶら下がり方法:
+	Hard Kinsoku	強い禁則
+	Header Rows	ヘッダー行
+	Hebrew	ヘブライ語
+	Height and Width	高さと幅
+	Height and width	高さと幅
+	Height Only	高さのみ
+	Height only	高さのみ
+	Hidden Characters	制御文字
+	Hide Bar	バーを隠す
+	Hide Guides	ガイドを隠す
+	Hide Menu Item	メニュー項目を隠す
+	Hide Others	他のレイヤーを隠す
+	Hide Rulers	定規を隠す
+	Hide Styles	スタイルを隠す
+	Hide/Lock Others	他のレイヤーを隠す・ロック
+	High Contrast	高コントラスト
+	High Quality	高品質
+	High Quality Display	高品質表示
+	Highlight	強調表示
+	Highlight:	ハイライト:
+	Horizontal	横書き
+	Horizontal Gridline Every:	水平グリッド線の間隔:
+	Horizontal Margins:	左右のマージン:
+	Horizontal Offset	水平オフセット
+	Horizontal Scale	水平比率
+	Horizontal Scale:	Horizontal Scale:
+	Horizontal Spacing	水平方向の間隔
+	Horizontal:	水平方向:
+	Hungarian	ハンガリー語
+	Hyperlink from the selected text or frames	選択したテキストやフレームからハイパーリンクを作成
+	Hyperlink Options…	ハイパーリンクのオプション…
+	Hyperlinks	ハイパーリンク
+	Hyperlinks & Cross-References	ハイパーリンクと相互参照
+	Hyperlinks Cross-References	ハイパーリンク・相互参照
+	Hyphen Limit:	ハイフネーションの連続行数上限:
+	Hyphenate	ハイフネーション
+	Hyphenate Across Column	段をまたいでハイフネーション
+	Hyphenate Capitalized Words	大文字で始まる単語をハイフネーション
+	Hyphenate Last Word	最後の単語をハイフネーション
+	Hyphenation Exceptions	ハイフネーションの例外
+	Hyphenation Settings	ハイフネーション設定
+	Hyphenation Zone:	ハイフネーション領域 :
+	Hyphenation…	ハイフネーション…
+	hyphens	ハイフン
+	Hyphens and Dashes	ハイフンとダッシュ
+	I, II, III, IV...	I, II, III, IV...
+	i, ii, iii, iv...	i, ii, iii, iv...
+	ICF Bottom	平均字面の下
+	ICF Top	平均字面の上
+	Ignore Text Wrap	テキストの回り込みを無視
+	Image import cancelled while a dialog is open	ダイアログが開いているため画像の読み込みをキャンセルしました
+	Import File	ファイルを読み込み
+	Import Options	読み込みオプション
+	Import Options: Styles	読み込みオプション: スタイル
+	Import XML	XML を読み込み
+	Import XML…	XML を読み込み…
+	In justified Arabic text	両端揃えのアラビア語テキストで使用
+	In Next Column	次の段
+	In Next Frame	次のフレーム
+	Inches Decimal	デシマルインチ
+	Include Bleed	裁ち落としを含める
+	Include document bleed	ドキュメントの塗り足しを含める
+	Include IDML	IDML を含める
+	Include Inside Edges	内側エッジを含める
+	Include PDF (Print)	PDF を含める（印刷）
+	Include Prefix when Numbering Pages	ページ番号にプレフィックスを含める
+	Include Roman Characters	欧文も含める
+	Include Stroke Weight	線の太さを含める
+	Include when exporting	書き出しに含める
+	Increase Point Size	文字サイズを拡大
+	Increment Every:	グリッドの間隔:
+	Indent	インデント
+	Indent to Here	ここまでインデント
+	Indents and Spacing	インデントと間隔
+	Index	索引
+	Index Page References	索引のページ参照
+	Ink Limit 300%	インキ量の上限 300%
+	Ink Manager	インキ管理
+	Inner Glow	内側の光彩
+	Inner Shadow	内側のシャドウ
+	Insert Anchored Object	アンカー付きオブジェクトを挿入
+	Insert Anchored Object…	アンカー付きオブジェクトを挿入…
+	Insert Break Character	改行・改ページ文字を挿入
+	Insert Column	列を挿入
+	Insert Column Left	左に列を挿入
+	Insert Column Right	右に列を挿入
+	Insert Column Rule	段落境界線を挿入
+	Insert Cross-Reference	相互参照を挿入
+	Insert Cross-Reference…	相互参照を挿入…
+	Insert Endnote	文末脚注を挿入
+	Insert field	フィールドを挿入
+	Insert Footnote	脚注を挿入
+	Insert Kashidas:	カシーダの挿入:
+	Insert Math Expression	数式を挿入
+	Insert Math Expression…	数式を挿入…
+	Insert Page	ページを挿入
+	Insert Page After	後ろにページを挿入
+	Insert Pages	ページを挿入
+	Insert Pages…	ページを挿入…
+	Insert Row	行を挿入
+	Insert Row Above	上に行を挿入
+	Insert Row Below	下に行を挿入
+	Insert Special Character	特殊文字を挿入
+	Insert Table…	表を挿入…
+	Insert Variable	変数を挿入
+	Insert White Space	空白文字を挿入
+	Insert:	挿入:
+	Inset	内側に切り欠き
+	Inset Spacing	フレーム内マージン
+	Inset spacing	内側の余白
+	Inset:	フレーム内マージン:
+	Inside Gutter:	内側の間隔:
+	Inside:	ノド:
+	Installed	インストール済み
+	Instructions:	指示:
+	Intent:	目的:
+	Interactive	インタラクティブ
+	Interactive for PDF	PDF のインタラクティブ機能
+	Interface Color Theme	インターフェイスのカラーテーマ
+	Interface Language	インターフェイスの言語
+	Internet Standard RGB (sRGB)	インターネット標準 RGB (sRGB)
+	Intersect	共通部分を残す
+	Invalid value	無効な値
+	Inverse Rounded	逆角丸
+	Inverse Rounded Rectangle	内向き角丸長方形
+	Inward	内向き
+	Isolate Blending	描画モードを分離
+	items	項目
+	Japanese Composition Settings	日本語文字組版
+	Join Path	パスを連結
+	Join the ArtCraft community	ArtCraft コミュニティに参加
+	Join the community	コミュニティに参加
+	Join:	角の形状:
+	Jumbo	最大
+	Jump Object	オブジェクトを飛び越す
+	Jump to Next Column	次の段へ移動
+	Justification	両端揃え
+	Justification…	両端揃え…
+	justify	両端揃え
+	Justify all lines	全行を両端揃え
+	Justify Left	両端揃え (最終行は左揃え)
+	Justify with last line aligned center	両端揃え (最終行は中央揃え)
+	Justify with last line aligned left	両端揃え (最終行は左揃え)
+	Justify with last line aligned right	両端揃え (最終行は右揃え)
+	Kanji	漢数字
+	Keep In Frame	フレーム内に保持
+	Keep Lines Together	行を分離しない
+	Keep Options	段落分離禁止オプション
+	Keep Options…	段落分離禁止オプション…
+	Keep Violations	段落保持の制約違反
+	Keep with Next:	次の段落と分離禁止:
+	Keep with Previous	前の段落と分離禁止
+	Kenten	圏点
+	Kenten Color	圏点カラー
+	Kenten Settings	圏点設定
+	Kenten Type:	圏点種類:
+	Kerning:	Kerning:
+	Keyboard Increments	キーボードの移動量
+	Kind:	種類:
+	Kinsoku Set:	禁則処理セット:
+	Kinsoku Type:	禁則調整方式:
+	Knockout Group	グループの抜き
+	Korean Kinsoku	韓国語禁則
+	Korean Line Breaks:	韓国語の改行:
+	Lab Color Space View	Lab カラースペース表示
+	Language:	Language:
+	Large Sample Text Size	サンプルテキスト（大）
+	Last Line Right Indent	最終行右インデント
+	Last Object Below	最背面のオブジェクト
+	Last Page	最後のページ
+	Last Spread	最後のスプレッド
+	Layer Options	レイヤーオプション
+	Layer Options for "{name}"…	「{name}」のレイヤーオプション…
+	Layer Options…	レイヤーのオプション…
+	Layout Options	レイアウトオプション
+	Layout/Index	レイアウト/索引
+	Layout/Pages	レイアウト/ページ
+	Leader:	リーダー:
+	Leading Model:	行送りの基準位置:
+	Leading:	行送り:
+	Left Indent	左インデント
+	Left Indent:	左インデント:
+	Left-aligned tab	左揃えタブ
+	Left-to-Right Paragraph Direction	左から右の段落
+	Left/Right Position:	左右位置:
+	Left/Top	肩付き
+	Legacy Macintosh RGB	旧 Macintosh RGB
+	Letter Spacing:	字間:
+	letters	英字
+	Level:	レベル:
+	Library Contents	ライブラリの内容
+	Library Items	ライブラリの項目
+	Ligatures	Ligatures
+	Light	明るい
+	Limit	上限
+	line	行
+	Line Break Options	改行オプション
+	Line Spacing:	行の間隔:
+	Line Stroke	斜線の線
+	Linear	線形
+	lines	行
+	Lines:	行数:
+	Link images	画像をリンク
+	Link status is unavailable.	リンクの状態を取得できません。
+	Link To:	リンク先:
+	Linked Stories	リンクされたストーリー
+	Links and Images	リンクと画像
+	Liquid guides	リキッドガイド
+	Liquid Layout	リキッドレイアウト
+	Liquid Page Rule	リキッドページルール
+	Liquid Page Rule:	リキッドページルール:
+	List Box	リストボックス
+	List Documents	ドキュメントの一覧
+	List Styles	スタイルの一覧
+	List Tools	ツールの一覧
+	List Type:	リストタイプ:
+	List:	リスト:
+	Load All Text Styles…	すべてのテキストスタイルを読み込み…
+	Load Character Styles…	文字スタイルを読み込み…
+	Load DTD	DTD を読み込み
+	Load DTD…	DTD を読み込み…
+	Load Paragraph Styles…	段落スタイルを読み込み…
+	Load Place Cursor	配置カーソルに読み込み
+	Load Profile…	プロファイルを読み込み…
+	Load Styles	スタイルを読み込み
+	Load Swatches	スウォッチを読み込み
+	Load Swatches…	スウォッチを読み込み…
+	Loading fonts…	フォントを読み込み中…
+	Load…	読み込み…
+	Lock Column Guides	列ガイドをロック
+	Lock Layer	レイヤーをロック
+	Lock Others	他のレイヤーをロック
+	Lock Zero Point	ゼロ点をロック
+	Loop	繰り返し再生
+	Low Resolution	低解像度
+	Magnification:	縮小率:
+	Make all settings the same	すべての設定を統一
+	Make Compound	複合パスを作成
+	Make Compound Path	複合パスを作成
+	Map Styles to Tags	スタイルをタグに対応付け
+	Margins	マージン
+	Margins and Columns	マージン・段組
+	Margins and Columns…	マージン・段組…
+	Margins:	マージン:
+	Markers	マーカー
+	Marks and Bleeds	トンボと塗り足し
+	Math Expression SVG	数式の SVG
 	Max:	最大:
+	Maximize Frame	領域を最大化
+	Maximum	最大
+	Maximum:	最大 :
+	Media	メディア
+	Media Options	メディアのオプション
+	Medium Dark	やや暗い
+	Medium Light	やや明るい
+	Medium Resolution	中解像度
+	Medium Sample Text Size	サンプルテキスト（中）
+	Menu Customization	メニューのカスタマイズ
+	Menus	メニュー
+	Menus…	メニュー…
+	Merge Cells	セルを結合
+	Merge Consecutive Borders and Shading	連続する囲み罫と背景色を結合
+	Merge into Active Layer	アクティブなレイヤーに結合
+	Merge Layers	レイヤーを結合
+	Merge options	結合オプション
+	Metrics	メトリクス
+	Min:	最小:
+	Minimum	最小
+	Minimum Scale:	最小比率:
+	Minimum Space Before First Footnote:	最初の脚注の前の最小間隔:
+	Minus Back	背面で型抜き
+	Missing Glyphs	欠落グリフ
+	Misspelled word → Correction (one per line):	綴りの誤った単語 → 修正後の単語 (1行に1件):
+	Miter	マイター
+	Miter Limit:	マイターの上限:
+	Modified	変更
+	Mojikumi Set:	文字組み:
+	Monospaced	等幅
+	More ArtCraft apps	他の ArtCraft アプリ
+	More Options	その他のオプション
+	Move Anchors	アンカーポイントを移動
+	Move Caret	挿入位置を移動
+	Move Column	列を移動
+	Move Column Guide	列ガイドを移動
+	Move Gap	すき間を移動
+	Move Guide	ガイドを移動
+	Move Layer	レイヤーを移動
+	Move Pages	ページを移動
+	Move Pages…	ページを移動…
+	Move panel column	パネル列を移動
+	Move Panel to New Window	パネルを新規ウィンドウに移動
+	Move panel window	パネルウィンドウを移動
+	Move Row	行を移動
+	Move Selection Here	選択範囲をここへ移動
+	Move tab group	タブグループを移動
+	Move to Color Group	カラーグループへ移動
+	Move to Group	グループへ移動
+	Move to Layer	レイヤーへ移動
+	Multiline	複数行
+	Multiple Objects	複数のオブジェクト
+	Multiple records	複数レコード
+	N/A	なし
+	Name with Color Value	カラー値を名前にする
+	Native	言語固有の数字
+	Nested Line Styles	入れ子行スタイル
+	Nested Styles	入れ子スタイル
+	Never (continuous)	振り直しなし (通し番号)
+	New Article	新規アーティクル
+	New Article from Selection	選択範囲から新規アーティクルを作成
+	New Book	新規ブック
+	New Bookmark	新規ブックマーク
+	New Bookmark for This Page	このページの新規ブックマーク
+	New Book…	新規ブック…
+	New Cell Style…	新規セルスタイル…
+	New Character Style	新規文字スタイル
+	New Character Style…	新規文字スタイル…
+	New Color Group	新規カラーグループ
+	New Color Group with Swatch	スウォッチを含む新規カラーグループ
+	New Color Swatch…	新規カラースウォッチ…
+	New Condition	新規条件
+	New condition name	新規条件名
+	New Condition…	新規条件…
+	New Cross-Reference	新規相互参照
+	New Document…	新規ドキュメント…
+	New GREP Style	新規 GREP スタイル
+	New group…	新規グループ…
+	New Hyperlink	新規ハイパーリンク
+	New Hyperlink Destination	新規ハイパーリンク先
+	New Hyperlink Destination…	新規ハイパーリンク先…
+	New Hyperlink…	新規ハイパーリンク…
+	New Library	新規ライブラリ
+	New Library…	新規ライブラリ…
+	New Line Style	新規行スタイル
+	New Nested Style	新規入れ子スタイル
+	New Note	新規注釈
+	New Note at Cursor	カーソル位置に新規注釈
+	New Object Style	新規オブジェクトスタイル
+	New Object Style…	新規オブジェクトスタイル…
+	New Page Reference	新規ページ参照
+	New Page Reference…	新規ページ参照…
+	New Paragraph Style	新規段落スタイル
+	New Paragraph Style…	新規段落スタイル…
+	New Parent	新規親ページ
+	New Parent…	新規親ページ…
+	New Section	新規セクション
+	New Stroke Style	新規線スタイル
+	New Stroke Style…	新規線スタイル…
+	New Swatch	新規スウォッチ
+	New Table Style…	新規表スタイル…
+	New Tag	新規タグ
+	New tag	新規タグ
+	Next Cell	次のセル
+	Next Document	次のドキュメント
+	Next Note	次の注釈
+	Next Object Above	1つ前面のオブジェクト
+	Next Object Below	1つ背面のオブジェクト
+	Next Object in Group	グループ内の次のオブジェクト
+	Next Page Number	次のページ番号
+	Next Spread	次のスプレッド
+	Next Style:	次のスタイル :
+	No Adjustment	調整しない
+	No articles: exports follow page order.	アーティクルがありません。ページ順に書き出します。
+	No book open.	開いているブックがありません。
+	No bookmarks. They become the PDF outline.	ブックマークがありません。ブックマークは PDF のしおりになります。
+	No Break	No Break
+	No changes.	変更がありません。
+	No conditions. Create one, then select text and click it to apply.	条件がありません。条件を作成し、テキストを選択してから条件名をクリックすると適用できます。
+	No conflicts	競合なし
+	No data source	データソースがありません
+	No Diagonal Lines	斜線なし
+	No document open	開いているドキュメントなし
+	No document.	ドキュメントがありません。
+	No errors	エラーなし
+	No fonts match	一致するフォントはありません
+	No hyperlinks. Select text or a frame, type a URL and click New.	ハイパーリンクがありません。テキストまたはフレームを選択し、URL を入力して「新規」をクリックします。
+	No library open.	開いているライブラリがありません。
+	No matches	一致するものはありません
+	No matching commands	一致するコマンドはありません
+	No notes in this document.	このドキュメントには注釈がありません。
+	No placed graphics.	配置された画像がありません。
+	No scripts. Add one below.	スクリプトがありません。下で追加してください。
+	No spot inks	特色インキはありません
+	No text anchors in this document.	このドキュメントにはテキストアンカーがありません。
+	No text selected	テキストが選択されていません
+	No Text Wrap	テキストの回り込みなし
+	Nonbreaking Hyphen	改行しないハイフン
+	Nonbreaking Space	改行しないスペース
+	None (keep transparency)	なし (透明を保持)
+	Nonprinting	プリントしない
+	Normal (W)	通常 (W)
+	Norwegian: Bokmål	ノルウェー語: ブークモール
+	Not a button	ボタンなし
+	Not a form field	フォームフィールドなし
+	Note text	注釈のテキスト
+	Notes	注釈
+	Number of Columns	列数
+	Number of columns	段数
+	Number of Pages	ページ数
+	Number of Pages:	ページ数:
+	Number of Recent Items to Display:	最近使用したファイルの表示数:
+	Number of Sides:	辺の数:
+	Number:	番号:
+count	Number:	数:
+	Numbered List	番号付きリスト
+	Numbering	番号付け
+	Numbering & Section Options	ノンブルとセクション設定
+	Numbering & Section Options…	ノンブルとセクション設定…
+	Numbering and Formatting	番号付けと書式
+	Numbers	自動番号
+	OBJECT	オブジェクト
+	Object & Layout	オブジェクト＆レイアウト
+	Object Constraints:	オブジェクトの制約:
+	Object Export Options	オブジェクトの書き出しオプション
+	Object Export Options…	オブジェクトの書き出しオプション…
+	Object is pinned relative to the page edge. Click to release.	オブジェクトはページの端を基準に固定されています。クリックすると解除します。
+	Object Layer Options	オブジェクトのレイヤーオプション
+	Object Layer Options…	オブジェクトのレイヤーオプション…
+	Object Layers	オブジェクトのレイヤー
+	Object Liquid Settings	オブジェクトのリキッド設定
+	Object States	オブジェクトステート
+	Object Style Options	オブジェクトスタイルの設定
+	Object Style Options…	オブジェクトスタイルの設定…
+	Object Styles	オブジェクトスタイル
+	Object-Based	オブジェクト基準
+	Object-based	オブジェクト基準
+	Object/Anchored Object	オブジェクト/アンカー付きオブジェクト
+	Object/Arrange	オブジェクト/重ね順
+	Object/Captions	オブジェクト/キャプション
+	Object/Clipping Path	オブジェクト/クリッピングパス
+	Object/Content	オブジェクト/内容
+	Object/Convert Point	オブジェクト/ポイントを切り換え
+	Object/Convert Shape	オブジェクト/図形を変換
+	Object/Effects	オブジェクト/効果
+	Object/Fitting	オブジェクト/オブジェクトサイズの調整
+	Object/Pathfinder	オブジェクト/パスファインダー
+	Object/Paths	オブジェクト/パス
+	Object/Select	オブジェクト/選択
+	Object/Transform	オブジェクト/変形
+	Object/Transform Again	オブジェクト/変形を再適用
+	Object:	オブジェクト:
+	objects	オブジェクト
+	Offset from Parent	親文字からのオフセット
+	Offsets	オフセット
+	OK changes all: text and paragraph/character styles.	OK でテキストと段落スタイル・文字スタイルをすべて変更します。
+	On Next Even Page	次の偶数ページ
+	On Next Odd Page	次の奇数ページ
+	On Next Page	次のページ
+	On Release	ボタンを離したとき
+	On Screen:	画面上:
+	One record	1件のレコード
+	Only Align First Line to Grid	最初の行のみグリッドに揃える
+	Open Book	ブックを開く
+	Open Bytes	バイトデータを開く
+	Open IDML	IDML を開く
+	Open Library	ライブラリを開く
+	Open Path	開いたパス
+	Open Recent	最近使用したファイルを開く
+	Open Recent File	最近使用したファイルを開く
+	Open source. No telemetry.	オープンソースです。利用情報は収集しません。
+	OpenType All Small Caps	OpenType All Small Caps
+	OpenType Denominator	OpenType Denominator
+	OpenType Features	OpenType 機能
+	OpenType font	OpenType フォント
+	OpenType Numerator	OpenType Numerator
+	OpenType Subscript	OpenType Subscript
+	OpenType Superscript	OpenType の上付き
+	Optical	オプティカル
+	Optical Margin Alignment	オプティカルマージン揃え
+	Options for Black on RGB and Grayscale Devices	RGB とグレースケール機器での黒のオプション
+	Ordinal	序数
+	Orientation	向き
+	Origin:	原点:
+	Orthogonal Line	直交線
+	Outer Glow	外側の光彩
+	Output All Blacks Accurately	すべての黒を正確に出力
+	Output All Blacks as Rich Black	すべての黒をリッチブラックで出力
+	Outside Gutter:	外側の間隔:
+	Outside:	小口:
+	Overprint	オーバープリント
+	Overprint [Black] Swatch at 100%	100% の「黒」スウォッチをオーバープリント
+	Overprint Fill	塗りをオーバープリント
+	Overprint Gap	すき間をオーバープリント
+	Overprint Preview	オーバープリントプレビュー
+	Overprint Stroke	線をオーバープリント
+	Override All Parent Page Items	親ページの全項目をオーバーライド
+	OVERSET	オーバーセット
+	Package	パッケージ
+	Packaged {count} files into {dir}	{count} 個のファイルを {dir} にパッケージしました
+	Page (1–{count}):	ページ (1–{count}):
+	Page Break	改ページ
+	Page Information	ページ情報
+	Page layout for print and screen — fast, open and scriptable.	印刷・画面向けの高速なページレイアウトツールです。オープンで、スクリプトにも対応します。
+	Page margin	ページマージン
+	Page Numbering	ノンブル
+	Page Range	ページ範囲
+	Page Range:	ページ範囲:
+	Page Size	ページサイズ
+	Page Size:	ページサイズ:
+	Page Transition	ページ切り替え効果
+	Page Transitions	ページ切り替え効果
+	Page · PPI	ページ・PPI
+	Page:	ページ:
+	pages	ページ
+	Pages Fixed	ページを固定
+	Pages on Top	ページを上に表示
+	Pages:	ページ:
+	Panel Layout	パネルレイアウト
+	Panel Locations	パネルの位置
+	Panel Options	パネルオプション
+	Paragraph alignment	段落の揃え
+	Paragraph Border	段落囲み罫
+	Paragraph Borders and Shading	段落囲み罫と段落背景色
+	Paragraph Borders and Shading…	段落囲み罫と段落背景色…
+	Paragraph Composer	段落単位の組版方式
+	Paragraph Direction:	段落の方向：
+	Paragraph Formatting	段落の書式
+	Paragraph Formatting Controls	段落形式コントロール
+	Paragraph Layout:	段落レイアウト:
+	Paragraph Return	改段落
+	Paragraph Rules	段落境界線
+	Paragraph Rules…	段落境界線…
+	Paragraph Shading	段落の背景色
+	Paragraph Spacing Limit:	段落スペース最大値 :
+	Paragraph Style Options	段落スタイルのオプション
+	Paragraph Style Options…	段落スタイルのオプション…
+	Paragraph Style:	段落スタイル:
+	Paragraph Styles panel	段落スタイルパネル
+	Paragraph Symbol	段落記号
+	Parent Character Spacing:	親文字間の調整:
+	Parent Options	親ページオプション
+	Parent Options…	親ページオプション…
+	Parent Pages	親ページ
+	Parent's Font	親文字と同じ
+	Parent:	親ページ:
+	Parents	親ページ
+	Parents Fixed	親ページを固定
+	Parents on Top	親ページを上に表示
+	Part of the ArtCraft suite of open creative tools.	オープンな制作ツール群 ArtCraft の一部です。
+	Pass csv, rows, or bytes from the control channel.	制御チャネルから csv、rows または bytes を渡します。
+	Paste	ペースト
+	Paste in Place	同じ位置にペースト
+	Paste Into	内部にペースト
+	Paste Vector Art	ベクトルアートをペースト
+	Paste without Formatting	書式なしでペースト
+	Pasteboard Options	ペーストボードのオプション
+	Pathfinder	パスファインダー
+	Pathfinder:	パスファインダー:
+	Paths:	パス:
+	PDF Preset:	PDF プリセット:
+	PDF/A-2b	PDF/A-2b
+	PDF/X-1a:2003	PDF/X-1a:2003
+	PDF/X-4	PDF/X-4
+	Per-Character Ruby	モノルビ
+	Perceptual	知覚的
+	Phone:	電話:
+	Pick a file in the folder holding the moved graphics	移動した画像のあるフォルダー内のファイルを選んでください
+	Pin bottom	下に固定
+	Pin left	左に固定
+	Pin right	右に固定
+	Pin top	上に固定
+	Pin:	固定:
+	Place	配置
+	Place and Link	配置してリンク
+	Place cancelled while a dialog is open	ダイアログが開いているため配置をキャンセルしました
+	Place Caret	挿入位置を指定
+	Place Contact Sheet	コンタクトシートを配置
+	Place Contact Sheet…	コンタクトシートを配置…
+	Place Item	項目を配置
+	Place Loaded Graphic	読み込み済みのグラフィックを配置
+	Place loaded images on new pages, in file order.	読み込んだ画像をファイル順に新しいページに配置します。
+	Place PDF	PDF を配置
+	Place Snippet	スニペットを配置
+	Place the insertion point in a table, or create one.	表内に挿入位置を置くか、表を作成してください。
+	Place with Import Options	読み込みオプションを指定して配置
+	Place with Import Options…	読み込みオプションを指定して配置…
+	Place…	配置…
+	Plain	プレーン
+	Plain Text	プレーンテキスト
+	Play on Page Load	ページ読み込み時に再生
+	Plays in EPUB export; print and PDF show the poster.	書き出した EPUB では再生され、プリントと PDF ではポスター画像が表示されます。
+	Polish	ポーランド語
+	Polygon Settings	多角形の設定
+	Polygon Settings…	多角形の設定…
+	Portuguese: Brazilian	ポルトガル語: ブラジル
+	Position panel above text frame	パネルをテキストフレームの上に配置
+	Poster	ポスター画像
+	Precise	精細
+	Prefix:	前置文字:
+	Preflight	プリフライト
+	Preflight Document	ドキュメントのプリフライト
+	Preflight Panel…	プリフライトパネル…
+	Presentation	プレゼンテーション
+	Preset Details	プリセットの詳細
+	Preset Name	プリセット名
+	Preview (W)	プレビュー (W)
+	Previous Cell	前のセル
+	Previous Document	前のドキュメント
+	Previous Note	前の注釈
+	Previous Object in Group	グループ内の前のオブジェクト
+	Previous Page Number	前のページ番号
+	Previous Spread	前のスプレッド
+	Primary Text Frame	主テキストフレーム
+	Print	プリント
+	Print Booklet	小冊子をプリント
+	Print Booklet…	小冊子をプリント…
+	Print each layout separately	レイアウトごとに別々に印刷
+	Print Layer	レイヤーをプリント
+	Printer's Marks	プリント用マーク
+	Printers	プリンター
+	Printing / Exporting:	プリント / 書き出し:
+	Printing and Proofing	プリントとカラー校正
+	Printing Instructions	印刷指示
+	Print…	プリント…
+	Prioritize Adjustment Amount	調整量を優先
+	Process	プロセス
+	Process Black	プロセスブラック
+	Process Cyan	プロセスシアン
+	Process Magenta	プロセスマゼンタ
+	Process Yellow	プロセスイエロー
+	Projecting	突出型
+	Proof Colors	カラー校正
+	Proof Setup	カラー校正設定
+	Properties Panel	プロパティパネル
+	Proportional	比例
+	Proportional Lining	可変幅ライニング数字
+	Proportional Oldstyle	可変幅オールドスタイル数字
+	Punctuation Space	句読点幅スペース
+	Push	押し出し
+	Push In First	追い込み優先
+	Push Out First	追い出し優先
+	Push Out Only	追い出しのみ
+	Put each version in its own folder	バージョンごとにフォルダーを分ける
+	Q	級
+	Quarter Space	四分スペース
+	Quick Actions	クイック操作
+	Quick Apply	クイック適用
+	Quick Apply…	クイック適用…
+	Quit DesignCraft	DesignCraft を終了
+	Quotation Marks	引用符
+	Radial	放射状
+	Radio Button	ラジオボタン
+	Re-center	中央に再配置
+	Recent	最近使用
+	Recent files	最近使用したファイル
+	Recently Used	最近使用した項目
+	Record	レコード
+	Records per page	ページあたりのレコード
+	Recover Documents	ドキュメントを復旧
+	Recovery Data	復旧データ
+	Redefine Document Style	ドキュメントのスタイルを再定義
+	Redefine Style	スタイルを再定義
+	Refresh Table of Contents	目次を更新
+	Registered Trademark Symbol	登録商標記号
+	Reject	却下
+	Reject All	すべて却下
+	Reject All Changes	すべての変更を却下
+	Reject Change	変更を却下
+	Relative Colorimetric	相対比色
+	Relative To:	基準位置:
+	Release	解除
+	Release Compound Path	複合パスを解除
+	Release State to Objects	ステートを解除してオブジェクトに戻す
+	Release to Objects	個別のオブジェクトに分離
+	Relink	再リンク
+	Relink to Folder	フォルダーに再リンク
+	Relink to Folder…	フォルダーに再リンク…
+	Relink…	再リンク…
+	Remove All Local Overrides	ローカルのオーバーライドをすべて解除
+	Remove Conditions from Selection	選択範囲から条件を解除
+	Remove Document	ドキュメントを除外
+	Remove Flex Layout	フレックスレイアウトを削除
+	Remove from Article	アーティクルから削除
+	Remove Hyphenation Exception	ハイフネーションの例外を削除
+	Remove Styles and Formatting from Text and Tables	テキストと表からスタイルと書式を削除
+	Rename Bookmark	ブックマークの名前を変更
+	Render	描画
+	Rensuuji	連数字処理
+	Reorder in Flex Layout	フレックスレイアウト内で並べ替え
+	Repeat Header Rows	ヘッダー行の繰り返し
+	Repeat Tab	タブを繰り返し
+	Replace With	置換後
+	Report an Issue	問題を報告
+	Required	必須
+	Reset All to Defaults	すべてをデフォルトにリセット
+	Reset Indents	インデントをリセット
+	Reset Shortcuts	ショートカットをリセット
+	Reset To Base	基準に戻す
+	Reset Workspace	ワークスペースをリセット
+	Resize	サイズを変更
+	Resize height	高さを変更
+	Resize Page	ページのサイズを変更
+	Resize width	幅を変更
+	Resize with Page:	ページと共にサイズ変更:
+	Resize:	サイズ変更:
+	Restart Numbering	番号の振り直し
+	Restart Numbering Every:	番号を振り直す単位:
+	Restart Numbers at This Level After:	このレベルの番号を振り直すきっかけ:
+	Restart/Continue Numbering	番号の振り直し/継続
+	Restore Frame Size	領域のサイズを元に戻す
+	Reverse Column	列（逆方向）
+	Reverse Path	パスの方向反転
+	Reverse Row	行（逆方向）
+	Reverse the gradient	グラデーションを反転
+	Revert	復帰
+	RGB Color Space View	RGB カラースペース表示
+	Right Indent	右インデント
+	Right Indent Tab	右インデントタブ
+	Right Indent:	右インデント:
+	Right to Left	右から左
+	Right-aligned tab	右揃えタブ
+	Right-click: stroke, groups	右クリック: 線・グループ
+	Right-to-Left Paragraph Direction	右から左の段落
+	Right/Bottom	右／下揃え
+	Roman Baseline	欧文ベースライン
+	Roman Word Break	欧文泣き別れ
+	Rotate 180°	180°回転
+	Rotate 90° Clockwise	時計回りに90°回転
+	Rotate 90° Counterclockwise	反時計回りに90°回転
+	Rotate Roman Characters in Vertical Text	縦組み中の欧文回転
+	Rotate Spread	スプレッドを回転
+	Rotation Angle	回転角度
+	Round	丸型
+	Rounded	角丸
+	Row	行
+	Row Height	行の高さ
+	Row Separator	行分解文字
+	Row spacing	行の間隔
+	Row ↑	行 ↑
+	Row ↓	行 ↓
+	Rows	行数
+	Rows first	行を優先
+	Rows:	行:
+	Ruby	ルビ
+	Ruby Adjusts Leading	ルビが行送りを調整
+	Ruby Color	ルビカラー
+	Ruby Font and Size	ルビのフォントとサイズ
+	Ruby Overhang:	文字かけ処理:
+	Ruby Placement and Spacing	ルビの位置と間隔
+	Ruby Type:	種類:
+	Ruby:	ルビ:
+	Ruby…	ルビ…
+	Rule Above	上の罫線
+	Rule Below	後境界線
+	Rule On	罫線を表示
+	Ruler Guide	定規ガイド
+	Ruler Units	定規の単位
+	Run	実行
+	Run Script	スクリプトを実行
+	Same as Previous Document in the Book	ブック内の前のドキュメントと同じ
+	Sample	サンプル
+	Sample Color (Eyedropper)	カラーを抽出 (スポイト)
+	Sample Document	サンプルドキュメント
+	Sans Serif	サンセリフ
+	Satin	サテン
+	Save As	別名で保存
+	Save Document Preset	ドキュメントプリセットを保存
+	Save Document Preset As:	ドキュメントプリセットの保存名:
+	Save Preset	プリセットを保存
+	Save Recovery Data	復旧データを保存
+	Save recovery data every:	復旧データの保存間隔:
+	Save Swatches for Exchange	交換用スウォッチを保存
+	Save Swatches for Exchange…	交換用スウォッチを保存…
+	Saved Presets	保存済みプリセット
+	Saves which bars show and where the panels are.	バーの表示状態とパネルの位置を保存します。
+	Scale for Descenders	ディセンダーに合わせて拡大・縮小
+	Scale X Percentage	X 方向の拡大・縮小率
+	Scale Y Percentage	Y 方向の拡大・縮小率
+	Scope:	範囲:
+	Screen and Email	画面とメール
+	Script	スクリプト
+	Script Label	スクリプトラベル
+	Search commands	コマンドを検索
+	Search fonts	フォントを検索
+	Search styles and commands…	スタイルとコマンドを検索…
+	Search:	検索範囲:
+	Search: character or U+code	検索: 文字または U+ コード
+	Section	セクション
+	Section Marker	セクションマーカー
+	Section Marker:	セクションマーカー:
+	Section Prefix:	セクションプレフィックス:
+	Section Symbol	節記号
+	Select a placed video or sound (File › Place a .mp4, .mov, .mp3, .wav …).	配置した動画または音声を選択します (ファイル › 配置で .mp4、.mov、.mp3、.wav などを配置)。
+	Select All	すべてを選択
+	Select All Guides	すべてのガイドを選択
+	Select All on Layer	レイヤー上のすべてを選択
+	Select an object or text to color its fill or stroke.	塗りや線にカラーを設定するオブジェクトまたはテキストを選択してください。
+	Select an object to give its fill a gradient.	塗りにグラデーションを適用するオブジェクトを選択してください。
+	Select an object to make it a button.	ボタンにするオブジェクトを選択します。
+	Select an object.	オブジェクトを選択してください。
+	Select Cells	セルを選択
+	Select Column	列を選択
+	Select Data Source…	データソースを選択…
+	Select Frame	フレームを選択
+	Select Row	行を選択
+	Select Table	表を選択
+	Select Text	テキストを選択
+	Select text or a text frame.	テキストまたはテキストフレームを選択してください。
+	Select text to apply a condition	条件を適用するテキストを選択してください
+	Select Tool	ツールを選択
+	Select two or more objects (or a group) to make a multi-state object.	複数のステートを持つオブジェクトにするには、2つ以上のオブジェクト (またはグループ) を選択します。
+	Select Word	単語を選択
+	Select; drag to move the selection to another layer	選択（ドラッグで選択範囲を別のレイヤーへ移動）
+	Selected Text	選択したテキスト
+	selection	選択範囲
+	Selection Attributes	選択範囲の属性
+	Send Backward	1つ背面へ
+	Sentence case	文頭を大文字に
+	sentences	文
+	Separated by commas	コンマで区切る
+	Separations Preview	分版プレビュー
+	Separator:	区切り文字:
+	Serialize	シリアライズ
+	Serif	セリフ
+	Sesame Dot	ゴマ
+	Set	セット
+	Set Active Layer	アクティブレイヤーを設定
+	Set Anchor	アンカーポイントを設定
+	Set Cross-Reference Format	相互参照の書式を設定
 	Set font size limits	フォントサイズの制限を設定
+	Set Footnote Text	脚注のテキストを設定
+	Set over the selected text; empty removes it.	選択したテキストの上にルビを付けます。空欄にすると削除します。
+	Set Shortcut	ショートカットを設定
+	Set Story Text	ストーリーのテキストを設定
+	Set Visibility / Lock	表示・ロックを設定
+	Settings for:	設定対象:
+	Shading	背景色
+	Shadow:	シャドウ:
+	Shape:	形状 :
+	Sharp	シャープ
+	Shatai	斜体
+	Shear	傾斜
+	Shear X Angle	X 方向の傾斜角度
+	Show / hide text with this condition	この条件のテキストの表示・非表示を切り替え
+	Show All Layers	すべてのレイヤーを表示
+	Show All Menu Items	すべてのメニュー項目を表示
+	Show All on Spread	スプレッド内のすべてを表示
+	Show Baseline Grid	ベースライングリッドを表示
+	Show CJK Features	CJK 機能を表示
+	Show Controls	再生コントロールを表示
+	Show Document Grid	ドキュメントグリッドを表示
+	Show Favorites Only	お気に入りのみ表示
+	Show Flex Controls	フレックスコントロールを表示
+	Show Font Names in English	フォント名を英語で表示
+	Show Hidden Characters	制御文字を表示
+	Show in the text	テキスト内で表示
+	Show Layer	レイヤーを表示
+	Show Note Anchors in Layout View	レイアウト表示で注釈アンカーを表示
+	Show Panel	パネルを表示
+	Show Parent Page Overlay	親ページオーバーレイを表示
+	Show Prefix/Suffix in:	前置文字・後置文字の表示箇所:
+	Show Problems Only	問題のみ表示
+	Show Recently Added	最近追加したフォントを表示
+	Show Right-to-Left Features	右から左の機能を表示
+	Show Similar Fonts	類似フォントを表示
+	Show State	ステートを表示
+	Show Styles	スタイルを表示
+	Show Tag Markers	タグマーカーを表示
+	Show Thumbnails	サムネールを表示
+	Show Vertically	縦に表示
+	Show/Hide Baseline Grid	ベースライングリッドを表示・非表示
+	Show/Hide Depth Ruler	深さ定規を表示・非表示
+	Show/Hide Document Grid	ドキュメントグリッドを表示・非表示
+	Show/Hide Frame Edges	フレームの枠を表示・非表示
+	Show/Hide Guides	ガイドを表示・非表示
+	Show/Hide Hidden Characters	制御文字を表示・非表示
+	Show/Hide Link Badge	リンクバッジを表示・非表示
+	Show/Hide Panels	パネルを表示・非表示
+	Show/Hide Panels Except Tools	ツール以外のパネルを表示・非表示
+	Show/Hide Paragraph Break Marks	段落の終わりのマークを表示・非表示
+	Show/Hide Rulers	定規を表示・非表示
+	Show/Hide Style Name Column	スタイル名の列を表示・非表示
+	Show/Hide Tagged Frames	タグ付きフレームを表示・非表示
+	Show/Hide Text Threads	テキストフレームの連結を表示・非表示
+	Shrink Ruby Width Automatically	ルビの文字幅を自動的に詰める
+	Signature	署名
+	Signature Field	署名フィールド
+	Similar to {family}	{family} に類似
+	Simple	シンプル
+	Simple - Wide	シンプル (幅広)
+	Simplified Chinese Kinsoku	簡体中国語禁則
 	Simplified Chinese Punctuation	簡体字中国語約物
+	Simulate Paper Color	用紙カラーをシミュレート
+	Single Column	単一段
+	Single Left Quotation Mark	左一重引用符
+	Single record	単一レコード
+	Single Right Quotation Mark	右一重引用符
+	Single Word Justification:	単語のみの行の揃え:
+	Single-line	1行単位
+	Single-line Composer	1行単位の組版方式
+	Sixth Space	六分スペース
+	Skew (False Italic)	歪み（斜体）
+	Skew:	Skew:
+	Slab Serif	スラブセリフ
+	Slashed Zero	斜線付きゼロ
+	Slug	スラッグ
+	Slug:	スラッグ:
+	Small Black Circle	小さい黒丸
+	Small Sample Text Size	サンプルテキスト（小）
+	Small White Circle	小さい白丸
+	Smart Dimensions	スマートサイズ
+	Smart Guide Options	スマートガイドのオプション
+	Smart Spacing	スマート間隔
+	Smart Text Reflow	テキスト量に応じたページの自動調整
+	Smooth	平滑化
+	Snap to Document Grid	ドキュメントグリッドにスナップ
+	Snap to Guides	ガイドにスナップ
+	Snap to Zone	スナップゾーン
+	Soft Kinsoku	弱い禁則
+	Softer	さらにソフトに
+	Solid	実線
+	Sort Entries in Alphabetical Order	項目をアルファベット順に並べ替え
+	Source:	ソース:
+	Space After	段落後の間隔
+	Space After Span:	段抜き後のアキ:
+	Space After Split:	段分割後のアキ:
+	Space After:	段落後の間隔:
+	Space Around	周囲に間隔
+	Space Before	段落前の間隔
+	Space Before Span:	段抜き前のアキ:
+	Space Before Split:	段分割前のアキ:
+	Space Before:	段落前の間隔:
+	Space Between	間隔を均等
+	Space Between Footnotes:	脚注間の間隔:
+	Space Between Paragraphs Using Same Style	同じスタイルの段落間のスペース
+	Space Evenly	均等に配置
+	Spacing Options	間隔オプション
+	Span Columns	段抜きと段分割
+paragraphLayout	Span Columns	段抜き
+	Span Columns…	段抜きと段分割…
+	Span Footnotes Across Columns	脚注を段にまたがって配置
+	Specify attributes to change	置換する属性を指定
+	Specify attributes to find	検索する属性を指定
+	Spine	ノド
+	Split Cell Horizontally	セルを横方向に分割
+	Split Cell Vertically	セルを縦方向に分割
+	Split Column	段分割
+	Split Note	注釈を分割
+	Split Path	パスを分割
+	Split Window	ウィンドウを分割
+	Spot	特色
+	Spread	スプレッド
+	Spread:	スプレッド:
+	Spreads	スプレッド
+	Spreads of up to 10 pages	最大10ページのスプレッド
+	Square	正方形
+	Square - Solid	塗りつぶしの正方形
+	Standard:	標準:
+	Star Inset:	星形のくぼみ:
+	Start #	開始ページ番号
+	Start a new document	新規ドキュメントを作成
+	Start At	開始番号
+	Start at:	開始番号:
+	Start Chapter Numbering at:	開始章番号:
+	Start Opacity:	開始の不透明度:
+	Start Page #	開始ページ番号
+	Start Page #:	開始ページ番号:
+	Start Page Numbering at:	開始ページ番号:
+	Start Paragraph:	段落の開始位置:
+	Start Section	セクション開始
+	Start/End:	始点/終点:
+	Start:	開始位置:
+	State Options	ステートのオプション
+	Step and Repeat	間隔を指定して複製
+	Step and Repeat…	間隔を指定して複製…
+	Stop Color:	分岐点のカラー:
+	stories	ストーリー
+	Story	ストーリー
+	story	ストーリー
+	Story Column Direction	ストーリーの段の方向
+	Story Direction	組み方向
+	Story Editor	ストーリーエディター
+	Story Editor Display	ストーリーエディターの表示
+	Straight Double Quotation Marks	直線型二重引用符
+	Straight Hash	直線ハッチ
+	Straight Single Quotation Mark (Apostrophe)	直線型一重引用符 (アポストロフィー)
+	Strikethrough On	Strikethrough On
+	Strikethrough Options	取り消し線オプション
+	Stripes	縞模様
+	Stroke & Corner Options	線とコーナーのオプション
+	Stroke (X)	線 (X)
+	Stroke Styles	線スタイル
+	Stroke Type	線の種類
+	Strokes and Fills…	線と塗り…
+	Structure	構造
+	Style Mapping	スタイルの対応付け
+	Style Name Conflicts	スタイル名の競合
+	Style Name:	スタイル名:
+	Style Options	スタイルオプション
+	Style Settings:	Style Settings:
+	Style Source	スタイルの同期元
+	Style source	スタイルの同期元
+	Styles panel	スタイルパネル
+	Stylistic Sets	字形セット
+	Subdivisions:	分割数:
+	Subscript	Subscript
+	Subscript:	下付き:
+	Substituted	代替
+	Substituted Fonts	代替フォント
+	Subtract	前面で型抜き
+	Suffix:	後置文字:
+	Superscript	上付き文字
+	Superscript:	上付き:
+	Suppress Text Wrap When Layer is Hidden	非表示レイヤーのテキストの回り込みを無視
+	Swap Fill and Stroke	塗りと線を入れ替え
+	Swap Fill and Stroke (Shift+X)	塗りと線を入れ替え (Shift+X)
+	Swash	スワッシュ
+	Swatch Name:	スウォッチ名:
+	Swatch Options	スウォッチオプション
+	Swatch Options…	スウォッチオプション…
+	Swedish	スウェーデン語
+	Symbol	記号
+	Symbols	記号
+	Symmetrical	対称
+	Synchronize	同期
+	Synchronize Book	ブックを同期
+	System default	システムのデフォルト
+	tab	タブ
+	Tab aligned on a character	文字揃えタブ
+	Tab Character	タブ文字
+	Tab Position:	タブ位置:
+	Table Dimensions	表の行数・列数
+	Table of Contents	目次
+	Table of Contents Entries	目次の項目
+	Table of Contents…	目次…
+	Table Options	表オプション
+	Table Panel	表パネル
+	Table Style	表スタイル
+	Table Style Options…	表スタイルのオプション…
+	Table/Convert Cell Type	表/セルの種類を変換
+	Table/Delete	表/削除
+	Table/Insert	表/挿入
+	Table/Select	表/選択
+	Tabular Lining	等幅ライニング数字
+	Tabular Oldstyle	等幅オールドスタイル数字
+	Tag Frame	フレームにタグを付与
+	Tag Text	テキストにタグを付与
+	Tag the selection	選択範囲にタグを付ける
+	Tag:	タグ:
+	Tagged PDF	タグ付き PDF
+	Tags	タグ
+	Tan	タン
+	Tate-Chu-Yoko	縦中横
+	Tate-chu-yoko Digits:	組数字（桁まで）:
+	Tate-chu-yoko Settings	縦中横設定
+	Teal	ティール
+	Technique:	テクニック:
+	text	テキスト
+	Text After:	後続テキスト:
+	Text Anchors	テキストアンカー
+	Text Color	[自動]
+	Text Display Options	テキスト表示オプション
+	Text Field	テキストフィールド
+	Text Frame	テキストフレーム
+	Text Frame General Options	テキストフレーム一般オプション
+	Text Frame Options	テキストフレーム設定
+	Text Frame Options…	テキストフレーム設定…
+	Text Message	テキストメッセージ
+	Text Style	テキストスタイル
+	Text Variables	テキスト変数
+	Text Wrap	テキストの回り込み
+	The affected page contains objects. Delete the page anyway?	対象のページにはオブジェクトが含まれています。ページを削除しますか？
+	The affected pages contain objects. Delete the pages anyway?	対象のページにはオブジェクトが含まれています。ページを削除しますか？
+	The fill isn't a gradient.	塗りはグラデーションではありません。
+	The library is empty. Select objects and Add Selection.	ライブラリは空です。オブジェクトを選択して「選択範囲を追加」を押してください。
+	The object changes height as the page changes height. Click to lock the object height.	オブジェクトの高さはページの高さに合わせて変わります。クリックすると高さをロックします。
+	The object changes width as the page changes width. Click to lock the object width.	オブジェクトの幅はページの幅に合わせて変わります。クリックすると幅をロックします。
+	The object's height is locked. Click to let the object change height as the page changes height.	オブジェクトの高さはロックされています。クリックすると、ページの高さに合わせて変わります。
+	The object's width is locked. Click to let the object change width as the page changes width.	オブジェクトの幅はロックされています。クリックすると、ページの幅に合わせて変わります。
+	The stroke isn't a gradient.	線はグラデーションではありません。
+	The structure is valid.	構造は有効です。
+	Thick - Thick	太線・太線
+	Thick - Thin	太線・細線
+	Thick - Thin - Thick	太線・細線・太線
+	Thin - Thick	細線・太線
+	Thin - Thick - Thin	細線・太線・細線
+	Thin - Thin	細線・細線
+	Thin Space	細いスペース
+	Third Space	三分スペース
+	This PDF has no layers.	この PDF にはレイヤーがありません。
+	This swatch can't be edited.	このスウォッチは編集できません。
+	through	終端を含む
+	Tint %	濃淡 %
+	Tint:	濃淡:
+	Title Case	各単語の先頭を大文字に
+	Titling Alternates	見出し用代替グリフ
+	To Text:	適用対象のテキスト:
+	Toggle double column	ツールバーの2列表示を切り替え
+	Toggle Fill and Stroke	塗りと線を切り替え
+	Toggle Normal/Preview	通常表示・プレビューを切り替え
+	Toggle Presentation	プレゼンテーションを切り替え
+	Toggle Selection	選択範囲への追加・解除
+	Tools Panel:	ツールパネル:
+	Tools: Double Column	ツール: 2列
+	top	上
+	Top Edge:	上端:
+	Top Inset	上インセット
+	Top Left Corner	左上角
+	Top Left:	左上:
+	Top Margin	上マージン
+	Top of Page	ページ上端
+	Top Right Corner	右上角
+	Top Right:	右上:
+	Track Changes	変更を記録
+	Track Changes in All Stories	すべてのストーリーの変更を記録
+	Tracking:	トラッキング:
+	Trademark Symbol	商標記号
+	Traditional Chinese Kinsoku	繁体中国語禁則
 	Traditional Chinese Punctuation	繁体字中国語約物
+	Transform Again	変形を再適用
+	Transform Again Individually	個別に再変形
+	Transform Panel	変形パネル
+	Transform Sequence Again	一連の変形を再実行
+	Transform Sequence Again Individually	一連の変形を個別に再実行
+	Transform Values	変形の値
+	Transformations are Totals	変形の累積値を表示
+	Transitions play in interactive PDF (full-screen mode).	ページ切り替え効果はインタラクティブ PDF (全画面モード) で再生されます。
+	Transparency Blend Space	透明合成のカラースペース
+	Transparency Flattener	透明の分割・統合
+	Transparency Flattener Presets	透明の統合プリセット
+	Transparency…	透明…
+	Triangle - Wide	三角形 (幅広)
+	Trim	仕上がり
+	TrueType font	TrueType フォント
+	Turkish	トルコ語
+	Type	書式
+	Type & Tables	書式と表
+	Type a word with ~ at each allowed break (ex~am~ple); without ~ the word is never hyphenated.	ハイフネーション可能な位置に ~ を入れて単語を入力します (例: ex~am~ple)。~ がなければ、その単語はハイフネーションされません。
+	Type on a Path	パス上のテキスト
+	Type on a Path Options	パス上のテキストのオプション
+	Type on a Path Options…	パス上のテキストのオプション…
+	Type Options	書式オプション
+	Type/Bulleted and Numbered Lists	書式/箇条書きと番号付きリスト
+	Type/Change Case	書式/大文字・小文字を変更
+	Type/Hyperlinks & Cross-References	書式/ハイパーリンクと相互参照
+	Type/Insert Break Character	書式/改行・改ページ文字を挿入
+	Type/Insert Special Character/Hyphens and Dashes	書式/特殊文字を挿入/ハイフンとダッシュ
+	Type/Insert Special Character/Markers	書式/特殊文字を挿入/マーカー
+	Type/Insert Special Character/Other	書式/特殊文字を挿入/その他
+	Type/Insert Special Character/Quotation Marks	書式/特殊文字を挿入/引用符
+	Type/Insert Special Character/Symbols	書式/特殊文字を挿入/記号
+	Type/Insert White Space	書式/空白文字を挿入
+	Type/Story Direction	書式/組み方向
+	Type/Text Variables	書式/テキスト変数
+	Type/Track Changes	書式/変更を記録
+	Type/Type on a Path	書式/パス上のテキスト
+	Typical	標準
+	Typical Display	標準表示
+	Typography	組版
+	UI Scaling	UI の拡大・縮小
+	UI Size:	UI サイズ:
+	Ukrainian	ウクライナ語
+	Unassigned	未指定
+	unassigned	未指定
+	Uncover	アンカバー
+	Underline On	Underline On
+	Underline Options	下線オプション
+	Ungroup Color Group	カラーグループを解除
+	Units & Increments	単位と増分
+	Unlimited	無制限
+	Unlink	リンクを解除
+	Unlock All Layers	すべてのレイヤーのロック解除
+	Unlock All on Spread	スプレッド内のすべてのロックを解除
+	Unlock Zero Point	ゼロ点のロックを解除
+	Unmerge	セルの結合解除
+	Unmerge Cells	セルの結合解除
+	Untag Selection	選択範囲のタグを解除
+	unused	未使用
+	up to	終端の手前まで
+	Up/Down Position:	上下位置:
+	Update Index	索引を更新
+	Update Link	リンクを更新
+	Update Numbering	ノンブルを更新
+	Update Table of Contents	目次を更新
+	URL:	URL:
+	US Business Card	US 名刺
+	Use Black Point Compensation	黒点補正を使用
+	Use Document Style Definition	ドキュメントのスタイル定義を使用
+	Use Global Light	共通光源を使用
+	Use OpenType Pro Ruby Glyphs	OpenType Pro のルビ字形を使用
+	Use Paragraph Gyoudori	段落行取りを使用
+	Use Typographer's Quotes	組版用の引用符を使用
+	User Dictionary	ユーザー辞書
+	User Dictionary (this document)	ユーザー辞書 (このドキュメント)
+	User Dictionary Words	ユーザー辞書の単語
+	User Dictionary…	ユーザー辞書…
+	Utilities	ユーティリティ
+	Validate	検証
+	Variable Font	バリアブルフォント
+	Variable font	バリアブルフォント
+	Versions	バージョン
+	Vertical	縦書き
+	Vertical Gridline Every:	垂直グリッド線の間隔:
+	Vertical Justification	垂直比率
+	Vertical justification	縦方向の揃え
+	Vertical Margins:	上下のマージン:
+	Vertical Scale	垂直比率
+	Vertical Scale:	Vertical Scale:
+	Vertical Spacing	垂直方向の間隔
+	Vertical:	垂直方向:
+	View Options	表示オプション
+	View Threshold:	表示する最小倍率:
+	View/Display Performance	表示/表示品質
+	View/Extras	表示/表示補助
+	View/Grids & Guides	表示/グリッドとガイド
+	View/Proof Setup	表示/カラー校正設定
+	View/Rotate Spread	表示/スプレッドを回転
+	View/Screen Mode	表示/スクリーンモード
+	View/Separations Preview	表示/分版プレビュー
+	View/Structure	表示/構造
+	W:	幅:
+	Warichu	割り注
+	Warichu Settings	割注設定
+	Warichu Size:	割注サイズ:
+	warnings	警告
+	Wavy	波線
+	Web	ウェブ
+	Web Hyperlink	ウェブハイパーリンク
+	Weight	太さ
+	Weight:	線の太さ:
+	Welcome to DesignCraft	DesignCraft へようこそ
+	When Scaling	拡大・縮小時
+	White Circle	白丸
+	White Sesame Dot	白ゴマ
+	White Triangle	白三角
+	Whole word	単語全体に一致
+	Width Only	幅のみ
+	Width only	幅のみ
+	Window/Arrange	ウィンドウ/配置
+	Window/Interactive	ウィンドウ/インタラクティブ
+	Window/Interface Color Theme	ウィンドウ/インターフェイスのカラーテーマ
+	Window/Output	ウィンドウ/出力
+	Window/Panels	ウィンドウ/パネル
+	Window/Type & Tables	ウィンドウ/書式と表
+	Window/Utilities	ウィンドウ/ユーティリティ
+	Wipe	ワイプ
+	With a Change Format and nothing in Change to, the found text stays and is only formatted	置換形式があり置換文字列が空のときは、検索したテキストはそのままで書式だけが変わります
+	With a Find Format, only text that has it is found; with nothing in Find what, all text that has it	検索形式があるときは、その書式のテキストだけが見つかります。検索文字列が空のときは、その書式のテキストすべてが見つかります
+	Word Spacing:	単語間隔:
+	words	単語
+	Words with at Least:	単語の最小文字数:
+	Words, one per line:	単語 (1行に1語):
+	World-Ready Paragraph Composer	World-Ready 段落単位の組版方式
+	World-Ready Single-line Composer	World-Ready 1行単位の組版方式
+	Wrap Around Bounding Box	外接矩形に沿って回り込み
+	Wrap Around Object Shape	オブジェクトの形状に沿って回り込み
+	Wrap Content	コンテンツを折り返す
+	x Height	x の高さ
+	X Offset:	X オフセット:
+	X:	X:
+	Y Offset:	Y オフセット:
+	Your Recent Items	最近使用した項目
+	Zoom To	ズーム倍率を指定
+	{count} changed	{count} 件変更しました
+	{count} characters don't fit	{count}文字が収まりません
+	{count} found	{count} 件見つかりました
+	{count} glyphs — click to insert at the text cursor	{count}グリフ — クリックでテキストカーソル位置に挿入
+	{count} match(es)	{count} 件一致しました
+	{count} replacement(s) made	{count} 件置換しました
+	{pages} Pages in {spreads} Spreads	{pages}ページ ({spreads}スプレッド)
+	⇧	⇧
+	⌃	⌃
+	⌘	⌘
+	⌥	⌥
+	⌥-click clears overrides	⌥ を押しながらクリックするとオーバーライドを消去します
+	▲ Modified	▲ 変更済み
+	⚠ Missing	⚠ リンク切れ
+	⚠ out of date	⚠ 要更新
