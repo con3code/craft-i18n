@@ -71,7 +71,7 @@ def app_rows(checkout, revision, locale):
         binary = temp / ('export.exe' if os.name == 'nt' else 'export')
         subprocess.run(['rustc', '--edition', '2021', str(temp / 'main.rs'), '-o', str(binary)], check=True)
         rows = {}
-        for line in output(str(binary)).splitlines():
+        for line in output(str(binary)).split('\n')[:-1]:
             context, text, translation = line.split('\t')
             rows.setdefault((context, text), translation)
         return rows
