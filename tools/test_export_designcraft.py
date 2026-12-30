@@ -8,7 +8,7 @@ import export_designcraft as export
 FILES = {
     'i18n/ja.rs': r'''pub(super) const TABLE: &[(&str, &str)] = &[("Open\n\"it\"", "開く\n\u{300c}it\u{300d}"), ("Skew:", ""), ("File", "ファ\u{2028}イル")];
 pub(super) const CONTEXT: &[(&str, &str, &str)] = &[("Columns:", "grid", "列:")];''',
-    'i18n/table.rs': '''pub(super) const TABLE: &[(&str, [&str; 5])] = &[("Skew:", ["", "", "", "傾き:", "倾斜："]), ("File", ["", "", "", "古い", "文件"])];''',
+    'i18n/table.rs': '''pub(super) const TABLE: &[(&str, [&str; 5])] = &[("Skew:", ["", "", "", "傾き:", "倾斜："]), ("File", ["", "", "", "古\\u{85}い", "文件"])];''',
     'i18n.rs': '''fn before() {}
 const CONTEXT: &[(&str, &str, [&str; 5])] = &[
     ("Number:", "count", ["", "", "", "数:", "数量："]),

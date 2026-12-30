@@ -74,10 +74,11 @@ def app_rows(checkout, revision, locale):
         subprocess.run(['rustc', '--edition', '2021', str(temp / 'main.rs'), '-o', str(binary)], check=True)
         rows = {}
         for line in output(str(binary)).split('\n')[:-1]:
-            if bad := INVISIBLE.search(line):
-                raise ValueError(f'{locale}: invisible character {bad[0]!r} in {line!r}')
             context, text, translation = line.split('\t')
             rows.setdefault((context, text), translation)
+        for (context, text), translation in rows.items():
+            if bad := INVISIBLE.search(context + text + translation):
+                raise ValueError(f'{locale}: invisible character {bad[0]!r} in the row for {text!r}')
         return rows
 
 
