@@ -43,6 +43,11 @@ class ExportTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'no built-in table'):
             self.rows('zh-hant')
 
+    def test_a_row_the_checker_would_refuse_stops_the_export(self):
+        with patch.dict(FILES, {'i18n/ja.rs': FILES['i18n/ja.rs'].replace('2028', '85')}):
+            with self.assertRaisesRegex(ValueError, 'invisible character'):
+                self.rows('ja')
+
     def test_export_leaves_out_shared_rows_and_keeps_the_wording_here(self):
         with tempfile.TemporaryDirectory() as directory:
             folder = Path(directory) / 'locales' / 'ja'

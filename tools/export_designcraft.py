@@ -33,6 +33,8 @@ LOCALES = {
     'zh-hans': ('简体中文', 'zh_hans', 4),
     'zh-hant': ('繁體中文', 'zh_hant', None),
 }
+# What the catalog checker refuses in a row; a tab separates its columns.
+INVISIBLE = re.compile('[\\x00-\\x08\\x0a-\\x1f\\x7f-\\x9f\\ufeff]')
 SHARED_CONTEXT = re.compile(r'^const CONTEXT: &\[.*?^\];$', re.M | re.S)
 MAIN = r'''fn esc(s: &str) -> String { s.replace('\\', "\\\\").replace('\t', "\\t").replace('\n', "\\n") }
 fn row(context: &str, source: &str, text: &str) {
@@ -72,6 +74,8 @@ def app_rows(checkout, revision, locale):
         subprocess.run(['rustc', '--edition', '2021', str(temp / 'main.rs'), '-o', str(binary)], check=True)
         rows = {}
         for line in output(str(binary)).split('\n')[:-1]:
+            if bad := INVISIBLE.search(line):
+                raise ValueError(f'{locale}: invisible character {bad[0]!r} in {line!r}')
             context, text, translation = line.split('\t')
             rows.setdefault((context, text), translation)
         return rows
