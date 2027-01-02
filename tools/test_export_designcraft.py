@@ -44,16 +44,17 @@ class ExportTests(unittest.TestCase):
             self.rows('zh-hant')
 
     def test_a_row_the_checker_would_refuse_stops_the_export(self):
-        with patch.dict(FILES, {'i18n/ja.rs': FILES['i18n/ja.rs'].replace('2028', '85')}):
-            with self.assertRaisesRegex(ValueError, 'invisible character'):
-                self.rows('ja')
+        for code in ('85', 'd'):
+            with patch.dict(FILES, {'i18n/ja.rs': FILES['i18n/ja.rs'].replace('2028', code)}):
+                with self.subTest(code), self.assertRaisesRegex(ValueError, 'invisible character'):
+                    self.rows('ja')
 
     def test_export_leaves_out_shared_rows_and_keeps_the_wording_here(self):
         with tempfile.TemporaryDirectory() as directory:
             folder = Path(directory) / 'locales' / 'ja'
             folder.mkdir(parents=True)
             (folder / 'common.tsv').write_text('\tSave\t保存\n\tType\t種類\n', encoding='utf-8')
-            (folder / 'designcraft.tsv').write_text('\tMax:\t上限:\n', encoding='utf-8')
+            (folder / 'designcraft.tsv').write_text('\tMax:\t上限:\n\tSave\t保存\n', encoding='utf-8')
             rows = {('', 'Save'): '保存', ('', 'Type'): '書式', ('', 'Max:'): '最大:'}
             self.assertEqual(export.export(Path(directory), 'ja', rows, check=True), [('', 'Type'), ('', 'Max:')])
             self.assertEqual(export.export(Path(directory), 'ja', rows), [('', 'Max:')])

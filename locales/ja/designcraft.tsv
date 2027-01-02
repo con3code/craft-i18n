@@ -122,7 +122,7 @@
 	Adjust Layout…	レイアウトを調整…
 	Adjust locked content	ロックされたコンテンツを調整
 	Adjust page elements to document changes	ページ要素をドキュメントの変更に合わせて調整
-	Adjust Rotation	ライン揃え
+	Adjust Rotation	回転を調整
 	Adjust Tsume	ツメの調整
 	Adjustment When Ruby Is Longer Than Parent	ルビが親文字より長い時の調整
 	Advanced	詳細
@@ -3082,8 +3082,8 @@ paragraphLayout	Span Columns	段抜き
 	Vertical	縦書き
 	Vertical Gridline Every:	垂直グリッド線の間隔:
 	Vertical Justification	縦方向の配置
-	Vertical justification	縦方向の揃え
-	Vertical Justification:	垂直方向の配置:
+	Vertical justification	縦方向の配置
+	Vertical Justification:	縦方向の配置:
 	Vertical Margins:	上下のマージン:
 	Vertical Scale	垂直比率
 	Vertical Scale:	垂直比率:

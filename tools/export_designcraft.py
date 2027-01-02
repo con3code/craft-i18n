@@ -7,7 +7,7 @@ python tools/export_designcraft.py ../designcraft --ref <source SHA> --check ja
 Requires Git and rustc, which decodes the Rust string literals. A locale's rows are those of its own
 table (`i18n/<module>.rs`), then its column of the shared table (`i18n/table.rs`) and of the shared
 contexts (`i18n.rs`), in the app's lookup order. A blank row is untranslated and left out, and so is
-one `common.tsv` translates alike. A row designcraft.tsv already has keeps its wording here.
+one `common.tsv` translates alike. Any other row designcraft.tsv already has keeps its wording.
 
 `--check` writes nothing and fails on a row that is missing or reads differently here, so it also
 finds the rows a later app change touched. Record the printed SHA in ATTRIBUTION.md.
@@ -73,7 +73,8 @@ def app_rows(checkout, revision, locale):
         binary = temp / ('export.exe' if os.name == 'nt' else 'export')
         subprocess.run(['rustc', '--edition', '2021', str(temp / 'main.rs'), '-o', str(binary)], check=True)
         rows = {}
-        for line in output(str(binary)).split('\n')[:-1]:
+        # Bytes, since text mode would turn a carriage return in a row into a line end.
+        for line in subprocess.check_output([str(binary)]).decode('utf-8').split('\n')[:-1]:
             context, text, translation = line.split('\t')
             rows.setdefault((context, text), translation)
         for (context, text), translation in rows.items():
@@ -89,7 +90,7 @@ def export(root, locale, rows, check=False):
     path = folder / 'designcraft.tsv'
     shared, kept = read(folder / 'common.tsv'), read(path)
     if not check:
-        kept = {key: text for key, text in rows.items() if shared.get(key) != text} | kept
+        kept = {key: text for key, text in (rows | kept).items() if shared.get(key) != text}
         path.write_text(render(LOCALES[locale][0], locale, 'DesignCraft', kept), encoding='utf-8', newline='\n')
     here = shared | kept
     return [key for key, text in rows.items() if here.get(key) != text]

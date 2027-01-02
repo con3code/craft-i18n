@@ -2508,20 +2508,25 @@ the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native spea
 
 ## DesignCraft: Japanese rows from the app's built-in tables, and the strings it showed in English
 
-`locales/ja/designcraft.tsv` gains two sets of rows, both checked against
+The rows `locales/ja/designcraft.tsv` gains, checked against
 `designcraft@a7202d5b8dcbb00ba294524d9f4d8f91fa8cbf8c`:
 
 - The app's own Japanese, moved with `tools/export_designcraft.py` from `crates/ui-egui/src/i18n/ja.rs`,
   the Japanese column of `i18n/table.rs` and the contexts in `i18n.rs`, under MIT OR Apache-2.0, by
   DesignCraft contributors, whose credits stay in those files' history. The wording is unchanged,
-  except that `Document Footnote Options...` ends in `...` like its English and
-  for the rows below.
+  except for `Document Footnote Options...`, which now ends in `...` like its English, and the
+  reworded and corrected rows below.
 - 1,124 strings the app showed in English and 21 replaced rows (19 that repeated the English and two
   wrong translations, `Text Color` and `Vertical Justification`), translated with Claude Code for
   @con3code from the plain meaning of the English (clean-room), AI-assisted, in the app's existing
   terminology.
 - 69 of the app's rows were then reworded, AI-assisted: 51 of the 164 that #1088 words differently,
-  where @con3code chose the wording of each, and 18 that go with them.
+  where @con3code chose the wording of each, and 18 that go with them. 26 of the 51, and
+  `Active Layer` among the 18, take the wording @Raruasu wrote with Muse (AI-assisted) in #1088. The
+  other 42 are new wordings for @con3code.
+- Three more of the app's rows were corrected, AI-assisted, from the plain meaning of the English:
+  `Adjust Rotation`, which said line alignment, and `Vertical Justification:` and
+  `Vertical justification`, which now use the same words as `Vertical Justification`.
 
 No native-speaker review of these rows is recorded. All that can be are listed in
 `drafts/ja/designcraft.tsv`; overrides of shared strings can't be.
