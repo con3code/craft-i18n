@@ -1,0 +1,37 @@
+# Korean (ko) Drafts of texturecraft.tsv: rows no Reviewer has accepted yet (ADR 0007).
+	{set}: {tiles}
+	{usage} ({count})
+	Shift + {button}
+	{key} + {button}
+	Shader
+	procedural
+	OpenGL
+	DirectX
+	GPU
+	CPU
+	Procedural
+	Status:
+	cm
+	UV
+	Triplanar
+	Bake
+	{map}, {channel}
+	GiB
+	MB
+	normal
+	uv
+	{percent}%
+	{set}: the UV layout could not be checked for overlaps
+	{size} GiB
+	{size} MiB
+	{bytes} B
+	{size} ({bytes})
+	{used} / {limit}
+	Luma
+	Console
+	16f bits
+	32f bits
+	TextureCraft could not restart: {error}. Start it again and open {file}.
+	TextureCraft could not restart: {error}. Start it again.
+	Opening the window through Xwayland for pen input. Set {variable}=1 to keep Wayland.
+	A window started with --control is not restarted.
